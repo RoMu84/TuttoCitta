@@ -597,7 +597,7 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
 <h3 id="articoli-09-10">Annata 09/10</h3>
 <dl class="articoli">
   <dt>Cagliari</dt>
-  <dd>Weekend fuori città. Cucina "terragna" in riva al mare"</dd>
+  <dd>Weekend fuori città. Cucina "terragna" in riva al mare</dd>
   <dt>Carbonia - Iglesias</dt>
   <dd><em>Nessun articolo</em></dd>
   <dt>Villacidro - Sanluri</dt>
