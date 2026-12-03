@@ -33,10 +33,17 @@ copertina, il numero di pagine e il mese di aggiornamento.
 
 Per ogni regione è inoltre presente una tabella riassuntiva dei layout utilizzati, una tabella
 espandibile con la lista dei comuni cartografati anno per anno e ordinati alfabeticamente, più una
-sezione dedicata ai titoli degli articoli degli anni novanta. Quando richiesto, sono anche presenti
-sezioni aggiuntive per segnalare eventuali anomalie di produzione.
+sezione dedicata ai titoli degli articoli degli anni novanta e di fine anni duemila. Quando richiesto,
+sono anche presenti sezioni aggiuntive per segnalare eventuali anomalie di produzione.
 
 Chiude la pagina una sezione coi dati aggregati in formato csv.
+
+<hr class="oro">
+
+Nel link qui sotto è possibile cercare una parola, un nome o un luogo fra i titoli di tutti gli
+articoli dei fascicoli in raccolta, e scoprire in quali fascicoli e in quali annate sono comparsi.
+
+[Cerca un articolo](cerca-articoli.md){: .marcato}
 
 <hr class="oro">
 

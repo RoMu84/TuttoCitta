@@ -777,6 +777,22 @@ table.de td.de-5, table.de td.de-8 { min-width:170px; }
   table.de td.de-0::before, table.de td.de-vuota { display:none; }
   table.de td.de-0::before { content:none; }
 }
+/* «Cerca un articolo» (.ca, 3 dicembre 2026): come la tabella dei dati editoriali, una scheda per
+   titolo sul telefono; le parole cercate evidenziate. */
+table.ca td.ca-0 { min-width:260px; }
+table.ca td.ca-3 { white-space:nowrap; }
+table.ca mark { background:#ffe48a; color:inherit; padding:0 1px; border-radius:2px; }
+@media (max-width:700px){
+  table.ca, table.ca tbody { display:block; width:100%; }
+  table.ca, table.de { margin-top:0; }   /* niente striscia vuota sopra la prima scheda */
+  table.ca thead { display:none; }
+  table.ca tr { display:block; padding:8px 10px 9px; border:1px solid var(--bordo); border-top:0; font-size:13.5px; }
+  table.ca tr:first-child { border-top:1px solid var(--bordo); }
+  table.ca td { display:block; border:0; padding:2px 0; min-width:0; }
+  table.ca td::before { content:attr(data-l) ":\00a0"; color:var(--tenue); }
+  table.ca td.ca-0 { font-size:15px; padding-bottom:4px; }
+  table.ca td.ca-0::before { content:none; }
+}
 /* Le tabelle di cerca-fascicoli (.cf) e cerca-localita (.cl): su computer tabelle; sul telefono una
    scheda per riga, senza intestazioni e senza scorrimento laterale (24 novembre 2026). */
 table.cf td.cf-t .pastiglia { margin-right:2px; }
@@ -1120,3 +1136,4 @@ button.tema:focus-visible { outline:2px solid var(--oro); outline-offset:2px; }
 .testata.raccolta button.tema:hover { color:#000; border-color:var(--scuro); }
 [data-tema="scuro"] .testata.raccolta button.tema { color:#0b1622; border-color:rgba(11,22,34,.5); }
 @media (max-width:700px){ button.tema { right:16px; top:14px; } }
+[data-tema="scuro"] table.ca mark { background:#6a5314; color:#fff3cf; }

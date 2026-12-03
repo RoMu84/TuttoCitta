@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerca un articolo nelle rubriche dei TuttoCittà</title>
+<meta name="description" content="Cerca una parola, un nome o un luogo fra i titoli degli articoli pubblicati nelle rubriche dei TuttoCittà: quella degli anni novanta e quella, molto più…">
+<link rel="canonical" href="https://romu84.github.io/TuttoCitta/pagine/cerca-articoli.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../Favicon.png">
+<link rel="stylesheet" href="../assets/sito.css">
+<script src="../assets/tema.js"></script>
+
+</head>
+<body class="raccolta">
+<header class="testata raccolta">
+  <div class="fascia">
+    <a class="marchio" href="../pagine/raccolta.html">TuttoCittà<span>la raccolta in dettaglio</span></a>
+    <button class="tema" type="button"><span class="a-scuro" title="Passa al tema scuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg> Scuro</span><span class="a-chiaro" title="Passa al tema chiaro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g></svg> Chiaro</span></button>
+    <nav class="menu">
+      <div class="voce">
+        <a href="../index.html">Vai al censimento</a>
+        <button class="apri" type="button" aria-expanded="false" aria-controls="tendina-4" aria-label="Mostra le pagine di Vai al censimento"><i class="freccia"></i></button>
+        <ul class="tendina" id="tendina-4"><li><a href="../index.html">Pagina principale</a></li><li><a href="../pagine/index.html">Introduzione</a></li><li><a href="../pagine/evoluzione-fascicoli.html">Evoluzione dei fascicoli</a></li><li><a href="../pagine/copertine.html">Copertine</a></li><li><a href="../pagine/sezioni.html">Sezioni</a></li><li><a href="../pagine/tabella-layout.html">Tabella dei layout</a></li><li><a href="../pagine/note-editore.html">Note dell'editore</a></li><li><a href="../pagine/tavole.html">Evoluzione della cartografia</a></li><li><a href="../pagine/inserti.html">Inserti speciali</a></li><li><a href="../pagine/stradarioseat.html">Il precursore: lo stradario SEAT</a></li><li><a href="../pagine/edizioni-regione-per-regione.html">Edizioni regione per regione</a></li><li><a href="../pagine/cerca-province.html">Cerca una provincia</a></li></ul>
+      </div>
+      <div class="voce">
+        <a href="../pagine/raccolta.html">La raccolta</a>
+        <button class="apri" type="button" aria-expanded="false" aria-controls="tendina-5" aria-label="Mostra le pagine di La raccolta"><i class="freccia"></i></button>
+        <ul class="tendina" id="tendina-5"><li><a href="../pagine/tabella-raccolta.html">Tabella della raccolta</a></li><li><a href="../pagine/fascicoli-ricercati.html">Fascicoli ricercati</a></li><li><a href="../pagine/cerca-raccolta.html">Cerca nella raccolta</a></li><li><a href="../pagine/cerca-province-raccolta.html">Cerca le copertine per provincia</a></li><li><a href="../pagine/cerca-articoli.html">Cerca un articolo</a></li><li><a href="../pagine/edizioni-annuali.html">Edizioni annuali</a></li></ul>
+      </div>
+      <a href="../pagine/cerca-raccolta.html">Cerca un fascicolo per provincia e annata</a>
+      <a href="../pagine/questioni-aperte.html">Questioni aperte</a>
+      <a href="../pagine/come-contribuire.html">Come contribuire</a>
+      <span class="stacco" aria-hidden="true"></span>
+      <a href="../pagine/licenza.html">Licenza</a>
+    </nav>
+  </div>
+</header>
+<main>
+<h1 id="cerca-un-articolo">Cerca un articolo</h1>
+<p>Cerca una parola, un nome o un luogo fra i titoli degli articoli pubblicati nelle rubriche dei
+TuttoCittà: quella degli anni novanta e quella, molto più breve, di fine anni duemila - inizio anni
+dieci. Per ogni titolo trovato sono indicati la rubrica, il fascicolo e l'annata in cui comparve, con un
+collegamento all'indice degli articoli della relativa pagina regionale.</p>
+<p>La ricerca comprende soltanto i fascicoli presenti nella raccolta: un argomento che qui non compare
+potrebbe trovarsi in uno dei fascicoli ancora mancanti.</p>
+<div class="cerca-raccolta">
+<label class="largo">Parole da cercare <input type="search" id="ca-testo" autocomplete="off" placeholder="per esempio: castello, Valtellina, ricetta"></label>
+<label>Regione <select id="ca-regione"><option value="">Tutte le regioni</option><option value="abruzzo">Abruzzo</option><option value="basilicata">Basilicata</option><option value="calabria">Calabria</option><option value="campania">Campania</option><option value="emilia-romagna">Emilia - Romagna</option><option value="friuli-venezia-giulia">Friuli - Venezia Giulia</option><option value="lazio">Lazio</option><option value="liguria">Liguria</option><option value="lombardia">Lombardia</option><option value="marche">Marche</option><option value="molise">Molise</option><option value="piemonte">Piemonte</option><option value="puglia">Puglia</option><option value="sardegna">Sardegna</option><option value="sicilia">Sicilia</option><option value="toscana">Toscana</option><option value="trentino-alto-adige">Trentino - Alto Adige</option><option value="umbria">Umbria</option><option value="valle-daosta">Valle d'Aosta</option><option value="veneto">Veneto</option></select></label>
+<label>Rubrica <select id="ca-periodo"><option value="">Tutte</option><option value="90">Anni novanta</option><option value="00">Fine anni duemila - inizio anni dieci</option></select></label>
+</div>
+<div id="ca-esito" aria-live="polite"><p class="cr-nota">Caricamento dei titoli…</p></div>
+
+<script>
+(function(){
+  var T = document.getElementById('ca-testo'), R = document.getElementById('ca-regione'),
+      P = document.getElementById('ca-periodo'), E = document.getElementById('ca-esito'), D = null, tempo;
+  var COL = ['Titolo', 'Rubrica', 'Fascicolo', 'Annata', 'Regione'];
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  // Senza accenti e senza maiuscole, lettera per lettera, così che le posizioni restino quelle del
+  // titolo e si possano evidenziare le parole trovate.
+  function piano(s){ var o = ''; for (var i = 0; i < s.length; i++) {
+    var c = s[i].normalize ? s[i].normalize('NFD').replace(/[̀-ͯ]/g, '') : s[i];
+    o += (c || s[i]).charAt(0).toLowerCase(); } return o; }
+  function annata(a){ var n = parseInt(a.slice(0, 2), 10); return (n >= 80 ? 1900 + n : 2000 + n) + '/' + a.slice(3); }
+  function evidenzia(t, parole){
+    var p = piano(t), segni = new Array(t.length + 1).join('0').split('');
+    parole.forEach(function(w){ var i = p.indexOf(w);
+      while (i >= 0) { for (var k = i; k < i + w.length; k++) segni[k] = '1'; i = p.indexOf(w, i + 1); } });
+    var h = '', dentro = false;
+    for (var i = 0; i < t.length; i++) {
+      if (segni[i] === '1' && !dentro) { h += '<mark>'; dentro = true; }
+      if (segni[i] !== '1' && dentro) { h += '</mark>'; dentro = false; }
+      h += esc(t[i]);
+    }
+    return h + (dentro ? '</mark>' : '');
+  }
+  function cerca(){
+    if (!D) return;
+    var q = piano(T.value.trim()), parole = q.split(/[^a-z0-9]+/).filter(function(w){ return w; }),
+        reg = R.value, per = P.value;
+    if (q.replace(/[^a-z0-9]/g, '').length < 3 && !reg) {
+      E.innerHTML = '<p class="cr-nota">Scrivi almeno tre lettere, oppure scegli una regione per vederne tutti i titoli.</p>';
+      return;
+    }
+    var righe = [], fascicoli = 0;
+    D.F.forEach(function(f){
+      var r = D.R[f[0]];
+      if (reg && r[1] !== reg) return;
+      var novanta = parseInt(f[2].slice(0, 2), 10) >= 80;
+      if (per === '90' && !novanta || per === '00' && novanta) return;
+      var prima = righe.length;
+      f[3].forEach(function(rub){ rub[1].forEach(function(t){
+        var p = piano(t);
+        if (parole.every(function(w){ return p.indexOf(w) >= 0; })) righe.push([t, rub[0], f, r]);
+      }); });
+      if (righe.length > prima) fascicoli++;
+    });
+    if (!righe.length) { E.innerHTML = '<p class="cr-nota">Nessun titolo trovato.</p>'; return; }
+    var h = '<p class="dim">' + righe.length + (righe.length === 1 ? ' articolo' : ' articoli') + ' in '
+      + fascicoli + (fascicoli === 1 ? ' fascicolo' : ' fascicoli') + '</p>'
+      + '<div class="scorri"><table class="dati ca"><thead><tr>'
+      + COL.map(function(c){ return '<th>' + c + '</th>'; }).join('') + '</tr></thead><tbody>';
+    righe.forEach(function(x){
+      var f = x[2], r = x[3];
+      var cel = [evidenzia(x[0], parole), esc(x[1]), esc(f[1]), annata(f[2]),
+                 '<a href="' + r[1] + '.html#articoli-' + f[2].replace('/', '-') + '">' + esc(r[0]) + '</a>'];
+      h += '<tr>' + cel.map(function(c, k){ return '<td class="ca-' + k + '" data-l="' + COL[k] + '">' + c + '</td>'; }).join('') + '</tr>';
+    });
+    E.innerHTML = h + '</tbody></table></div>';
+  }
+  function presto(){ clearTimeout(tempo); tempo = setTimeout(cerca, 200); }
+  T.addEventListener('input', presto); R.addEventListener('change', cerca); P.addEventListener('change', cerca);
+  fetch('../assets/articoli.json').then(function(r){ return r.json(); })
+    .then(function(d){ D = d; cerca(); })
+    .catch(function(){ E.innerHTML = '<p class="cr-nota">Titoli non disponibili.</p>'; });
+})();
+</script>
+</main>
+<footer class="pie">
+<div class="fascia">
+Contatto: <span class="contatto" data-u="rigilkent84" data-d="hotmail.com"></span> ·
+Segnalazioni sul <a href="https://github.com/romu84/TuttoCitta">repository</a>
+</div>
+</footer>
+<script>
+/* Tendine dell'intestazione. Dove c'è un puntatore l'apertura al passaggio la fa il
+   foglio di stile; qui si aggiunge quel che il solo CSS non può: apertura al tocco,
+   chiusura toccando fuori o con Esc, stato annunciato con aria-expanded. Se questo
+   codice non venisse eseguito resterebbero i collegamenti delle pagine contenitore,
+   che elencano le stesse sottopagine. */
+(function(){
+  var voci = Array.prototype.slice.call(document.querySelectorAll('.menu .voce'));
+  if (!voci.length) return;
+  var conPuntatore = window.matchMedia && window.matchMedia('(hover:hover)').matches;
+
+  function stato(v, aperta){
+    v.classList.toggle('aperta', aperta);
+    var b = v.querySelector('.apri');
+    if (b) b.setAttribute('aria-expanded', aperta ? 'true' : 'false');
+  }
+  function chiudi(tranne){
+    voci.forEach(function(v){ if (v !== tranne) stato(v, false); });
+  }
+
+  voci.forEach(function(v){
+    var b = v.querySelector('.apri');
+    if (b) b.addEventListener('click', function(e){
+      e.preventDefault();
+      e.stopPropagation();           /* altrimenti chiude subito il gestore sul documento */
+      var apri = !v.classList.contains('aperta');
+      chiudi(v); stato(v, apri);
+    });
+    /* Tabulando dentro la voce l'elenco si apre da sé; sul pulsante no, perché lì
+       ad aprire è Invio, che arriva come clic. */
+    v.addEventListener('focusin', function(e){
+      if (e.target.classList.contains('apri')) return;
+      chiudi(v); stato(v, true);
+    });
+    v.addEventListener('focusout', function(e){
+      var dove = e.relatedTarget;
+      if (v.contains(dove)) return;
+      /* Se il fuoco sta passando a un'altra voce del menu, chiudere adesso sposterebbe
+         il pannello mentre il dito è ancora premuto, e il tocco andrebbe perso fra la
+         pressione e il rilascio: a chiudere ci pensa il gestore del clic, dopo. */
+      if (dove && dove.closest && dove.closest('.menu')) return;
+      stato(v, false);
+    });
+    /* Con il puntatore l'apertura al passaggio è del CSS: se un clic ha lasciato la
+       voce aperta, uscendo si richiude, senza restare appesa sopra il contenuto. */
+    if (conPuntatore) v.addEventListener('mouseleave', function(){ stato(v, false); });
+  });
+
+  document.addEventListener('click', function(e){
+    if (!(e.target instanceof Element) || !e.target.closest('.menu .voce')) chiudi(null);
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape' && e.key !== 'Esc') return;
+    var aperta = null;
+    voci.forEach(function(v){ if (v.classList.contains('aperta')) aperta = v; });
+    if (!aperta) return;
+    stato(aperta, false);
+    var b = aperta.querySelector('.apri');   /* il fuoco torna dove si era */
+    if (b) b.focus();
+  });
+})();
+
+/* Trascinare col mouse le tabelle più larghe della pagina. Un clic senza movimento
+   resta un clic, quindi i collegamenti nelle celle funzionano come prima; il tocco
+   non è toccato, perché col dito lo scorrimento laterale c'è già. */
+(function(){
+  if (!window.PointerEvent) return;
+  var SOGLIA = 5;   /* pixel di movimento prima che una pressione diventi trascinamento */
+  var scatole = Array.prototype.slice.call(document.querySelectorAll('.scorri'));
+  function misura(s){ s.classList.toggle('trascinabile', s.scrollWidth > s.clientWidth + 1); }
+  function misuraTutte(){ scatole.forEach(misura); }
+  misuraTutte();
+  window.addEventListener('resize', misuraTutte);
+  window.addEventListener('load', misuraTutte);   /* le copertine cambiano la larghezza */
+
+  scatole.forEach(function(s){
+    var x0 = 0, sx0 = 0, premuto = false, trascinato = false, id = null;
+    /* la tabella della ricerca si riempie dopo il caricamento: si rimisura al passaggio */
+    s.addEventListener('mouseenter', function(){ misura(s); });
+    s.addEventListener('pointerdown', function(e){
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      misura(s);
+      if (!s.classList.contains('trascinabile')) return;
+      premuto = true; trascinato = false; id = e.pointerId;
+      x0 = e.clientX; sx0 = s.scrollLeft;
+    });
+    s.addEventListener('pointermove', function(e){
+      if (!premuto || e.pointerId !== id) return;
+      var dx = e.clientX - x0;
+      if (!trascinato) {
+        if (Math.abs(dx) < SOGLIA) return;
+        trascinato = true;
+        s.classList.add('trascinando');
+        if (window.getSelection) window.getSelection().removeAllRanges();
+        try { s.setPointerCapture(id); } catch (err) {}
+      }
+      s.scrollLeft = sx0 - dx;
+      e.preventDefault();
+    });
+    function fine(e){
+      if (!premuto || e.pointerId !== id) return;
+      premuto = false;
+      s.classList.remove('trascinando');
+      try { s.releasePointerCapture(id); } catch (err) {}
+      if (!trascinato) return;
+      /* il rilascio dopo un trascinamento non deve aprire il collegamento sotto il mouse */
+      function blocca(ev){ ev.preventDefault(); ev.stopPropagation(); }
+      s.addEventListener('click', blocca, true);
+      setTimeout(function(){ s.removeEventListener('click', blocca, true); }, 0);
+    }
+    s.addEventListener('pointerup', fine);
+    s.addEventListener('pointercancel', fine);
+    /* le immagini delle copertine, altrimenti, si trascinerebbero via come file */
+    s.addEventListener('dragstart', function(e){
+      if (s.classList.contains('trascinabile')) e.preventDefault();
+    });
+  });
+})();
+</script>
+<script>
+/* L'indirizzo non compare nel sorgente: viene composto qui, così i raccoglitori
+   automatici, che leggono l'HTML statico senza eseguire codice, non lo trovano. */
+document.querySelectorAll('.contatto').forEach(function(e){
+  var a=document.createElement('a');
+  a.href='mail'+'to:'+e.dataset.u+String.fromCharCode(64)+e.dataset.d;
+  a.textContent=e.dataset.u+String.fromCharCode(64)+e.dataset.d;
+  e.appendChild(a);
+});
+</script>
+<script>
+/* Esclusione dal conteggio: aprendo una pagina con ?escludimi=1 il browser memorizza
+   il contrassegno che GoatCounter riconosce, e da quel momento non conta piu le visite
+   da questo dispositivo. Con ?contami=1 il contrassegno viene rimosso. */
+try {
+  var qs=location.search;
+  if (qs.indexOf('escludimi=1')>-1) localStorage.setItem('skipgc','t');
+  if (qs.indexOf('contami=1')>-1)   localStorage.removeItem('skipgc');
+} catch(e) {}
+</script>
+<script data-goatcounter="https://romu84.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
