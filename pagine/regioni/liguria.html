@@ -311,6 +311,13 @@ Segnalazioni sul <a href="https://github.com/romu84/TuttoCitta">repository</a>
   /* Per le tabelle costruite dopo il caricamento, come quella di «Cerca una provincia»
      (19 novembre 2026): ognuna ha la sua chiave. */
   window.schedeMatrice = function(tab){ chiaveFatta = false; schede(tab); };
+  /* «Situazione al» della tabella della raccolta (6 dicembre 2026): cambiate le caselle, le
+     schede si rifanno tutte da capo, con la chiave sopra la prima. */
+  window.rifaiSchede = function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.schede-matrice'), function(e){ e.remove(); });
+    chiaveFatta = false;
+    Array.prototype.forEach.call(document.querySelectorAll('table.matrice.a-schede'), schede);
+  };
 })();
 
 </script>

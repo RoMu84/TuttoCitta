@@ -221,6 +221,17 @@ details.scheda-matrice .striscia-scheda { grid-column:2; margin-top:5px; }
 .casella.manca { background:#fff; border:1px solid #8593a1; }
 table.matrice.possesso td.np { background:#efefef; }
 table.matrice.possesso td.manca { background:#fff; }
+.cerca-raccolta.situazione { max-width:380px; margin-bottom:10px; }
+/* Grafico della crescita della raccolta (pagina «raccolta», 6 dicembre 2026) */
+figure.crescita { margin:18px 0 8px; max-width:640px; }
+figure.crescita svg { width:100%; height:auto; display:block; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+figure.crescita .valore { fill:var(--scuro); }
+figure.crescita .presa { fill:transparent; }
+figure.crescita .barra:hover .valore { opacity:.82; }
+figure.crescita .griglia { stroke:var(--bordo); stroke-width:1; }
+figure.crescita .base { stroke:var(--tenue); stroke-width:1; }
+figure.crescita .asse { fill:var(--tenue); font-size:12px; }
+figure.crescita .cifra { fill:var(--testo); font-size:13px; font-weight:600; }
 p.legenda-possesso { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:14px; color:var(--tenue);
   font-family:system-ui,-apple-system,"Segoe UI",sans-serif; max-width:44rem; }
 p.legenda-possesso span { display:inline-flex; align-items:center; gap:7px; }

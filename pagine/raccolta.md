@@ -69,3 +69,24 @@ e che quindi eccedono il conteggio regolare. Uno scarto di una pagina riguarda l
 copertina; uno scarto di due dice che è impegnata anche la quarta, cosa che capita soltanto nei
 fascicoli con layout «TuttoCittà metà duemila», con le sole eccezioni di Trento 84 e Genova 2004/2005. Entrambi i numeri sono nei csv di ciascuna regione,
 nelle colonne `pagine_totali` e `pagine_comprese_copertine`.
+
+## La crescita della raccolta
+
+Dal 2024 la consistenza puntuale della raccolta viene registrata e fissata regolarmente al 31 dicembre di
+ogni anno. I due punti di controllo precedenti, del 5 marzo 2021 e dell'8 giugno 2023, sono stati ricavati
+da vecchi indici della raccolta salvati all'epoca, prima che nascesse l'idea di registrare l'incremento con
+cadenza annuale. I numeri contano le caselle della [tabella della raccolta](tabella-raccolta.md), dove il
+menu «Situazione al» mostra quali fascicoli erano già in raccolta a ciascun punto di controllo.
+
+<figure class="crescita"><svg viewBox="0 0 640 250" role="img" aria-labelledby="crescita-t"><title id="crescita-t">Fascicoli in raccolta a ciascun punto di controllo</title><line class="griglia" x1="56" x2="630" y1="205.0" y2="205.0"/><text class="asse" x="48" y="209.0" text-anchor="end">0</text><line class="griglia" x1="56" x2="630" y1="170.0" y2="170.0"/><text class="asse" x="48" y="174.0" text-anchor="end">250</text><line class="griglia" x1="56" x2="630" y1="135.0" y2="135.0"/><text class="asse" x="48" y="139.0" text-anchor="end">500</text><line class="griglia" x1="56" x2="630" y1="100.0" y2="100.0"/><text class="asse" x="48" y="104.0" text-anchor="end">750</text><line class="griglia" x1="56" x2="630" y1="65.0" y2="65.0"/><text class="asse" x="48" y="69.0" text-anchor="end">1.000</text><line class="griglia" x1="56" x2="630" y1="30.0" y2="30.0"/><text class="asse" x="48" y="34.0" text-anchor="end">1.250</text><g class="barra"><title>5 marzo 2021: 254 fascicoli (anni ottanta 91, anni novanta 156, dal 1998/99 7)</title><rect class="presa" x="56.0" y="10" width="143.5" height="220"/><path class="valore" d="M95.8,205 V173.4 q0,-4 4,-4 H155.8 q4,0 4,4 V205 Z"/><text class="cifra" x="127.8" y="161.4" text-anchor="middle">254</text><text class="asse" x="127.8" y="225" text-anchor="middle">5 marzo 2021</text></g><g class="barra"><title>8 giugno 2023: 637 fascicoli (anni ottanta 223, anni novanta 331, dal 1998/99 83)</title><rect class="presa" x="199.5" y="10" width="143.5" height="220"/><path class="valore" d="M239.2,205 V119.8 q0,-4 4,-4 H299.2 q4,0 4,4 V205 Z"/><text class="cifra" x="271.2" y="107.8" text-anchor="middle">637</text><text class="asse" x="271.2" y="225" text-anchor="middle">8 giugno 2023</text></g><g class="barra"><title>31 dicembre 2024: 1.039 fascicoli (anni ottanta 391, anni novanta 470, dal 1998/99 178)</title><rect class="presa" x="343.0" y="10" width="143.5" height="220"/><path class="valore" d="M382.8,205 V63.5 q0,-4 4,-4 H442.8 q4,0 4,4 V205 Z"/><text class="cifra" x="414.8" y="51.5" text-anchor="middle">1.039</text><text class="asse" x="414.8" y="225" text-anchor="middle">31 dicembre 2024</text></g><g class="barra"><title>31 dicembre 2025: 1.211 fascicoli (anni ottanta 433, anni novanta 549, dal 1998/99 229)</title><rect class="presa" x="486.5" y="10" width="143.5" height="220"/><path class="valore" d="M526.2,205 V39.5 q0,-4 4,-4 H586.2 q4,0 4,4 V205 Z"/><text class="cifra" x="558.2" y="27.5" text-anchor="middle">1.211</text><text class="asse" x="558.2" y="225" text-anchor="middle">31 dicembre 2025</text></g><line class="base" x1="56" x2="630" y1="205" y2="205"/></svg></figure>
+
+| Punto di controllo | In raccolta | 1981/82 – 1989/90 | 1990/91 – 1997/98 | 1998/99 – 2014/15 | Nuovi |
+|---|---|---|---|---|---|
+| 5 marzo 2021 | **254** | 91 | 156 | 7 | — |
+| 8 giugno 2023 | **637** | 223 | 331 | 83 | 383 |
+| 31 dicembre 2024 | **1.039** | 391 | 470 | 178 | 402 |
+| 31 dicembre 2025 | **1.211** | 433 | 549 | 229 | 172 |
+
+Per confronto, i fascicoli accertati nei tre periodi sono 670, 696 e
+625. Il punto di controllo per la casella di ciascun fascicolo è nel file
+[`dati/raccolta_storia.csv`](../dati/raccolta_storia.csv).

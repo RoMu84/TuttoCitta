@@ -35,6 +35,7 @@ dati/
   aggregati_per_annata.csv     calendario editoriale e foliazione
   attributi_grafici_per_annata.csv   sfondo delle mappe, cornice, foto dello stradario
   comuni_per_fascicolo.csv     indice delle località mappate, per decennio
+  raccolta_storia.csv          fascicoli in raccolta, col primo punto di controllo in cui c'erano
   <regione>_fascicoli.csv      censimento di dettaglio: un fascicolo per riga
   <regione>_cartografia.csv    censimento di dettaglio: una città cartografata per riga
   <regione>_articoli.csv       censimento di dettaglio: un titolo della rubrica per riga
