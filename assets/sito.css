@@ -228,10 +228,13 @@ figure.crescita svg { width:100%; height:auto; display:block; font-family:system
 figure.crescita .valore { fill:var(--scuro); }
 figure.crescita .presa { fill:transparent; }
 figure.crescita .barra:hover .valore { opacity:.82; }
+figure.crescita .solo-totale .valore { fill:var(--scuro); opacity:.5; }
+figure.crescita .solo-totale:hover .valore { opacity:.42; }
 figure.crescita .griglia { stroke:var(--bordo); stroke-width:1; }
 figure.crescita .base { stroke:var(--tenue); stroke-width:1; }
 figure.crescita .asse { fill:var(--tenue); font-size:12px; }
 figure.crescita .cifra { fill:var(--testo); font-size:13px; font-weight:600; }
+@media (max-width:700px){ figure.crescita .asse { font-size:15px; } figure.crescita .cifra { font-size:17px; } }
 p.legenda-possesso { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:14px; color:var(--tenue);
   font-family:system-ui,-apple-system,"Segoe UI",sans-serif; max-width:44rem; }
 p.legenda-possesso span { display:inline-flex; align-items:center; gap:7px; }
