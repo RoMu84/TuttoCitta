@@ -107,13 +107,11 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
   var gP, gB, gBc, gC, gE, gD, gS, PZ = [], BO = [], BC = [];
   function costruisci(){
     svg.setAttribute('viewBox', '0 0 ' + D.W + ' ' + D.H);
-    // Ogni linea spessa ha sotto una copia piu larga e chiara (scura nel tema scuro), un bordino che
-    // la tiene visibile anche sopra i colori di copertina scuri, come il blu degli inizi anni novanta
-    // (Roberto, 7 dicembre 2026). Le linee leggere (province nello stesso fascicolo) non l'hanno.
+    // Un bordino chiaro sotto le linee, solo nella vista del colore di copertina e solo dove i fascicoli
+    // da tutte e due le parti sono scuri, come il blu degli inizi anni novanta: li le linee scure
+    // sparivano. Messo dappertutto impastava le viste a piu colori (Roberto, 7 dicembre 2026).
     gP = nuovo('g', {}, svg); gS = nuovo('g', {'class': 'sintesi'}, svg);
     var gL = nuovo('g', {}, svg); gBc = nuovo('g', {}, gL);
-    nuovo('path', {d: D.confini_reg, 'class': 'cas l-regione'}, gL);
-    nuovo('path', {d: D.contorno, 'class': 'cas l-costa'}, gL);
     gB = nuovo('g', {}, gL);
     D.pezzi.forEach(function(p, i){ PZ.push(nuovo('path', {d: p[3], 'data-i': i, 'class': 'pz'}, gP)); });
     D.sintesi.forEach(function(s){ nuovo('path', {d: D.pezzi[s[2]][3], 'data-s': D.sintesi.indexOf(s), 'class': 'pz s'}, gS); });
@@ -160,8 +158,8 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
       }
       if (cl && reg >= 0 && pa[0] !== reg && pc[0] !== reg) cl = (cl === 'l-fasc' || cl === 'l-prov-s') ? 'l-fuori' : '';
       e.setAttribute('class', 'bd ' + cl); e.style.display = cl ? '' : 'none';
-      var cas = cl && cl !== 'l-prov' && cl !== 'l-fuori';
-      BC[k].setAttribute('class', 'bd cas ' + cl); BC[k].style.display = cas ? '' : 'none';
+      var cas = vista === 'col' && cl && cl !== 'l-prov' && cl !== 'l-fuori' && per[a] && per[c] && scuro(per[a].col) && scuro(per[c].col);
+      BC[k].setAttribute('class', 'bd cas ' + (pa[0] !== pc[0] ? 'l-regione' : cl)); BC[k].style.display = cas ? '' : 'none';
     });
     // capoluoghi delle province divise ed etichette, solo sulla regione
     gC.innerHTML = ''; gE.innerHTML = '';

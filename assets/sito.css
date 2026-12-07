@@ -847,7 +847,7 @@ svg.mappa-f .s2, .st.s2 { fill:#8bb2d9; background:#8bb2d9; } svg.mappa-f .s3, .
 svg.mappa-f .s4, .st.s4 { fill:#2f6690; background:#2f6690; }
 svg.mappa-f .bd { fill:none; }
 svg.mappa-f .cas { fill:none; stroke:rgba(255,255,255,.9) !important; stroke-dasharray:none !important; }
-svg.mappa-f .cas.l-fasc, svg.mappa-f .cas.l-costa { stroke-width:3.2; } svg.mappa-f.regione .cas.l-fasc { stroke-width:4; }
+svg.mappa-f .cas.l-fasc { stroke-width:3.2; } svg.mappa-f.regione .cas.l-fasc { stroke-width:4; }
 svg.mappa-f .cas.l-regione { stroke-width:3.8; } svg.mappa-f.regione .cas.l-regione { stroke-width:4.6; }
 svg.mappa-f .cas.l-gen { stroke-width:3.2; } svg.mappa-f .cas.l-prov-s { stroke-width:2.6; }
 svg.mappa-f .l-prov { stroke:#8a97a8; stroke-width:.8; stroke-dasharray:1.5 2.5; }
@@ -1250,7 +1250,7 @@ button.tema:focus-visible { outline:2px solid var(--oro); outline-offset:2px; }
 [data-tema="scuro"] svg.mappa-f .l-fasc, [data-tema="scuro"] svg.mappa-f .l-gen, [data-tema="scuro"] svg.mappa-f .l-regione,
 [data-tema="scuro"] svg.mappa-f .l-costa, [data-tema="scuro"] svg.mappa-f .l-prov-s { stroke:#dce7f3; }
 [data-tema="scuro"] svg.mappa-f .capo { fill:#dce7f3; }
-[data-tema="scuro"] svg.mappa-f .cas { stroke:rgba(8,12,18,.9) !important; }
+[data-tema="scuro"] svg.mappa-f .cas { stroke:none !important; }
 [data-tema="scuro"] svg.mappa-f .l-fuori { stroke:#34465a; }
 [data-tema="scuro"] svg.mappa-f .etich { fill:#f1f5fa; stroke:rgba(15,23,32,.85); }
 [data-tema="scuro"] .lg-f, [data-tema="scuro"] .lg-g { border-color:#dce7f3; }
