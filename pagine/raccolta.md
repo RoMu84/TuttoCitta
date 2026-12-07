@@ -47,10 +47,18 @@ articoli dei fascicoli in raccolta, e scoprire in quali fascicoli e in quali ann
 
 <hr class="oro">
 
-Nel link qui sotto è infine possibile generare una tabella che include la lista di tutti i fascicoli
+Nel link qui sotto è possibile generare una tabella che include la lista di tutti i fascicoli
 pubblicati in una determinata annata selezionabile.
 
 [Edizioni annuali](edizioni-annuali.md){: .marcato}
+
+<hr class="oro">
+
+Nel link qui sotto è infine possibile vedere sulla carta d'Italia, annata per annata, quali fascicoli
+sono in raccolta e quali mancano, e per ciascuna provincia la quota dei fascicoli accertati già
+raccolti. È la mappa dei fascicoli del censimento, aperta sulla vista della raccolta.
+
+[La mappa della raccolta](mappa.html?vista=rac){: .marcato}
 
 ## Due regole sul conto delle pagine
 

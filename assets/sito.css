@@ -807,6 +807,82 @@ table.ca mark { background:#ffe48a; color:inherit; padding:0 1px; border-radius:
   table.ca td.ca-0 { font-size:15px; padding-bottom:4px; }
   table.ca td.ca-0::before { content:none; }
 }
+/* La mappa dei fascicoli (pagine/mappa.html, 7 dicembre 2026) */
+.mf-comandi { display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin:18px 0 10px;
+  padding:10px 14px; background:var(--sup, #f3f6f9); border:1px solid var(--bordo); border-radius:8px; }
+.mf-comandi button { font:inherit; font-size:15px; width:34px; height:34px; border-radius:6px; cursor:pointer;
+  border:1px solid var(--bordo); background:var(--fondo, #fff); color:var(--testo); }
+.mf-comandi.fermo .mf-tempo { opacity:.35; }
+.mf-annata { min-width:118px; font-size:14px; color:var(--tenue); }
+.mf-annata b { font-size:22px; color:var(--testo); margin-left:4px; font-variant-numeric:tabular-nums; }
+#mf-cursore { flex:1 1 200px; accent-color:var(--scuro); }
+.mf-scelta { font-size:14px; color:var(--tenue); white-space:nowrap; }
+.mf-scelta select { font:inherit; color:var(--testo); background:var(--fondo, #fff); border:1px solid var(--bordo);
+  border-radius:6px; padding:4px 6px; margin-left:4px; max-width:210px; }
+.mf-corpo { display:grid; grid-template-columns:minmax(0, 3fr) minmax(220px, 1.25fr); gap:18px; align-items:start; }
+@media (max-width:820px){ .mf-corpo { grid-template-columns:1fr; } }
+.mf-carta { position:relative; }
+#mf-italia { position:absolute; left:8px; top:8px; z-index:2; font:inherit; font-size:13px; padding:4px 10px;
+  border-radius:6px; border:1px solid var(--bordo); background:var(--fondo, #fff); color:var(--testo); cursor:pointer; }
+svg.mappa-f { width:100%; height:auto; display:block; background:var(--sup, #f3f6f9); border-radius:6px; aspect-ratio:auto; }
+svg.mappa-f path { vector-effect:non-scaling-stroke; }
+svg.mappa-f .pz { cursor:pointer; stroke:none; }
+svg.mappa-f.regione .pz.fuori { fill:#e4e8ed !important; cursor:pointer; }
+svg.mappa-f .pz:hover { filter:brightness(.93); }
+svg.mappa-f .z0, .mf-legenda .z0, .chip.z0 { fill:#d6e4f2; background:#d6e4f2; }
+svg.mappa-f .z1, .mf-legenda .z1, .chip.z1 { fill:#f4e1bd; background:#f4e1bd; }
+svg.mappa-f .z2, .mf-legenda .z2, .chip.z2 { fill:#d7ead3; background:#d7ead3; }
+svg.mappa-f .z3, .chip.z3 { fill:#e8d6ea; background:#e8d6ea; }
+svg.mappa-f .z4, .chip.z4 { fill:#f5d5cb; background:#f5d5cb; }
+svg.mappa-f .forse { fill-opacity:.5; }
+.mf-legenda i.forse { background:#d6e4f2; opacity:.5; }
+svg.mappa-f .vuota { fill:#fff; }
+svg.mappa-f .st-r, .st-r { fill:#2f6690; background:#2f6690; }
+svg.mappa-f .st-m, .st-m { fill:#f2d48f; background:#f2d48f; }
+svg.mappa-f .pz.st-p { fill:#e8ecf1; }
+.st-p { background:repeating-linear-gradient(45deg, #fff 0 3px, #a3adb9 3px 5px); }
+.st-v { background:#fff; }
+svg.mappa-f .s0, .st.s0 { fill:#e3edf7; background:#e3edf7; } svg.mappa-f .s1, .st.s1 { fill:#b9d1ea; background:#b9d1ea; }
+svg.mappa-f .s2, .st.s2 { fill:#8bb2d9; background:#8bb2d9; } svg.mappa-f .s3, .st.s3 { fill:#5a8fc2; background:#5a8fc2; }
+svg.mappa-f .s4, .st.s4 { fill:#2f6690; background:#2f6690; }
+svg.mappa-f .bd { fill:none; }
+svg.mappa-f .l-prov { stroke:#8a97a8; stroke-width:.8; stroke-dasharray:1.5 2.5; }
+svg.mappa-f .l-fasc { stroke:#16304f; stroke-width:1.3; }
+svg.mappa-f.regione .l-fasc { stroke-width:2; }
+svg.mappa-f .l-gen { stroke:#16304f; stroke-width:1.4; stroke-dasharray:6 4; }
+svg.mappa-f .l-prov-s { stroke:#16304f; stroke-width:.9; }
+svg.mappa-f .l-fuori { stroke:#b5bfcb; stroke-width:.8; }
+svg.mappa-f .l-regione { fill:none; stroke:#16304f; stroke-width:1.8; pointer-events:none; }
+svg.mappa-f.regione .l-regione { stroke-width:2.4; }
+svg.mappa-f .l-costa { fill:none; stroke:#16304f; stroke-width:1.2; pointer-events:none; }
+svg.mappa-f .l-dist { fill:none; stroke:#c8922a; stroke-width:.8; pointer-events:none; }
+svg.mappa-f .capo { fill:#16304f; pointer-events:none; }
+svg.mappa-f .etich { font-family:system-ui, -apple-system, "Segoe UI", sans-serif; font-weight:600; fill:#16304f;
+  paint-order:stroke; stroke:rgba(255,255,255,.85); stroke-width:.22em; pointer-events:none; }
+svg.mappa-f .etich .pc { font-weight:400; }
+svg.mappa-f .etich.su-scuro { fill:#fff; stroke:rgba(0,0,0,.55); }
+.mf-suggerimento { position:absolute; pointer-events:none; background:var(--fondo, #fff); color:var(--testo); z-index:3;
+  border:1px solid var(--bordo); border-radius:6px; padding:7px 10px; font-size:13px; line-height:1.4;
+  box-shadow:0 2px 8px rgba(0,0,0,.12); max-width:260px; }
+.mf-lato h3 { font-size:15px; margin:4px 0 8px; }
+.mf-lato ul { list-style:none; padding:0; margin:0 0 16px; font-size:14px; }
+.mf-lato li { padding:5px 0; border-bottom:1px solid var(--bordo); }
+.mf-lato li.vai { cursor:pointer; } .mf-lato li.vai:hover { background:var(--sup, #f3f6f9); }
+.mf-lato li.tot { color:var(--tenue); }
+.mf-lato li small { display:block; color:var(--tenue); margin-left:20px; }
+.mf-lato li .chip { display:inline-block; width:11px; height:11px; border-radius:2px; margin-right:7px;
+  vertical-align:-1px; border:1px solid rgba(0,0,0,.25); }
+.mf-lato li .stato { display:inline-block; font-size:12px; padding:0 6px; border-radius:9px; margin-left:6px;
+  border:1px solid var(--bordo); color:var(--tenue); }
+.mf-lato li .stato.r { background:#2f6690; color:#fff; border-color:#2f6690; }
+.mf-barra { display:block; height:6px; margin:4px 0 0 20px; background:var(--bordo); border-radius:3px; }
+.mf-barra b { display:block; height:100%; background:#2f6690; border-radius:3px; }
+.mf-legenda { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13px; color:var(--tenue); margin:10px 0 0; }
+.mf-legenda[hidden], .mf-legenda span[hidden] { display:none; }
+.mf-legenda i { display:inline-block; width:26px; height:0; vertical-align:middle; margin-right:6px; }
+.mf-legenda i.st { width:16px; height:12px; border:1px solid #8a97a8; border-radius:2px; margin-right:4px; }
+.lg-f { border-top:2.5px solid #16304f; } .lg-p { border-top:1.5px dotted #8a97a8; }
+.lg-g { border-top:2px dashed #16304f; } .lg-d { border-top:1.5px solid #c8922a; }
 /* Le tabelle di cerca-fascicoli (.cf) e cerca-localita (.cl): su computer tabelle; sul telefono una
    scheda per riga, senza intestazioni e senza scorrimento laterale (24 novembre 2026). */
 table.cf td.cf-t .pastiglia { margin-right:2px; }
@@ -1151,3 +1227,26 @@ button.tema:focus-visible { outline:2px solid var(--oro); outline-offset:2px; }
 [data-tema="scuro"] .testata.raccolta button.tema { color:#0b1622; border-color:rgba(11,22,34,.5); }
 @media (max-width:700px){ button.tema { right:16px; top:14px; } }
 [data-tema="scuro"] table.ca mark { background:#6a5314; color:#fff3cf; }
+[data-tema="scuro"] svg.mappa-f.regione .pz.fuori { fill:#1a2532 !important; }
+[data-tema="scuro"] svg.mappa-f .z0, [data-tema="scuro"] .z0 { fill:#24405e; background:#24405e; }
+[data-tema="scuro"] svg.mappa-f .z1, [data-tema="scuro"] .z1 { fill:#54431f; background:#54431f; }
+[data-tema="scuro"] svg.mappa-f .z2, [data-tema="scuro"] .z2 { fill:#284a2e; background:#284a2e; }
+[data-tema="scuro"] svg.mappa-f .z3, [data-tema="scuro"] .z3 { fill:#4a2f50; background:#4a2f50; }
+[data-tema="scuro"] svg.mappa-f .z4, [data-tema="scuro"] .z4 { fill:#5a352b; background:#5a352b; }
+[data-tema="scuro"] .mf-legenda i.forse { background:#24405e; }
+[data-tema="scuro"] svg.mappa-f .vuota, [data-tema="scuro"] .st-v { fill:#0f1720; background:#0f1720; }
+[data-tema="scuro"] svg.mappa-f .pz.st-p { fill:#1f2a36; }
+[data-tema="scuro"] svg.mappa-f .st-r, [data-tema="scuro"] .st-r { fill:#5b9bd0; background:#5b9bd0; }
+[data-tema="scuro"] svg.mappa-f .st-m, [data-tema="scuro"] .st-m { fill:#8a6a24; background:#8a6a24; }
+[data-tema="scuro"] svg.mappa-f .s0, [data-tema="scuro"] .st.s0 { fill:#1c2d40; background:#1c2d40; }
+[data-tema="scuro"] svg.mappa-f .s1, [data-tema="scuro"] .st.s1 { fill:#24486b; background:#24486b; }
+[data-tema="scuro"] svg.mappa-f .s2, [data-tema="scuro"] .st.s2 { fill:#2f6690; background:#2f6690; }
+[data-tema="scuro"] svg.mappa-f .s3, [data-tema="scuro"] .st.s3 { fill:#4b88bf; background:#4b88bf; }
+[data-tema="scuro"] svg.mappa-f .s4, [data-tema="scuro"] .st.s4 { fill:#7fb0de; background:#7fb0de; }
+[data-tema="scuro"] svg.mappa-f .l-fasc, [data-tema="scuro"] svg.mappa-f .l-gen, [data-tema="scuro"] svg.mappa-f .l-regione,
+[data-tema="scuro"] svg.mappa-f .l-costa, [data-tema="scuro"] svg.mappa-f .l-prov-s { stroke:#dce7f3; }
+[data-tema="scuro"] svg.mappa-f .capo { fill:#dce7f3; }
+[data-tema="scuro"] svg.mappa-f .l-fuori { stroke:#34465a; }
+[data-tema="scuro"] svg.mappa-f .etich { fill:#f1f5fa; stroke:rgba(15,23,32,.85); }
+[data-tema="scuro"] .lg-f, [data-tema="scuro"] .lg-g { border-color:#dce7f3; }
+[data-tema="scuro"] .mf-lato li .stato.r, [data-tema="scuro"] .mf-barra b { background:#5b9bd0; border-color:#5b9bd0; }

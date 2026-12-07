@@ -30,6 +30,15 @@ Il testo di riferimento è il [riassunto della licenza in
 italiano](https://creativecommons.org/licenses/by/4.0/deed.it), che rimanda al
 [codice legale completo](https://creativecommons.org/licenses/by/4.0/legalcode.it).
 
+## Dati di terzi usati nella mappa
+
+La [mappa dei fascicoli](mappa.md) usa i confini delle province dell'ISTAT (confini delle unità
+amministrative a fini statistici, al 1° gennaio 2011 e, per la Sardegna, del 2001, versione
+generalizzata), rilasciati in licenza CC BY 4.0. Fonte: ISTAT.
+
+Le linee dei distretti telefonici sono ricavate dai prefissi telefonici dei comuni registrati in
+[Wikidata](https://www.wikidata.org), i cui dati sono rilasciati in pubblico dominio (CC0).
+
 ## Segnalazioni
 
 Per una richiesta di rimozione di una riproduzione o di una trascrizione, o per qualsiasi questione
