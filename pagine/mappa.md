@@ -67,15 +67,22 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
   function prov(f){ return f.p.join(', ') + (f.amb === 1 ? ' (città e dintorni)' : f.amb === 2 ? ' (resto della provincia)' : ''); }
   function stato(f){ return f.prob ? 'st-p' : f.r ? 'st-r' : 'st-m'; }
   function scuro(h){ if (!h) return false; var r = parseInt(h.slice(1,3),16), g = parseInt(h.slice(3,5),16), b = parseInt(h.slice(5,7),16); return 0.299*r + 0.587*g + 0.114*b < 140; }
-  var gP, gB, gC, gE, gD, gS, PZ = [], BO = [];
+  var gP, gB, gBc, gC, gE, gD, gS, PZ = [], BO = [], BC = [];
   function costruisci(){
     svg.setAttribute('viewBox', '0 0 ' + D.W + ' ' + D.H);
-    gP = nuovo('g', {}, svg); gS = nuovo('g', {'class': 'sintesi'}, svg); gB = nuovo('g', {}, svg);
+    // Ogni linea spessa ha sotto una copia piu larga e chiara (scura nel tema scuro), un bordino che
+    // la tiene visibile anche sopra i colori di copertina scuri, come il blu degli inizi anni novanta
+    // (Roberto, 7 dicembre 2026). Le linee leggere (province nello stesso fascicolo) non l'hanno.
+    gP = nuovo('g', {}, svg); gS = nuovo('g', {'class': 'sintesi'}, svg);
+    var gL = nuovo('g', {}, svg); gBc = nuovo('g', {}, gL);
+    nuovo('path', {d: D.confini_reg, 'class': 'cas l-regione'}, gL);
+    nuovo('path', {d: D.contorno, 'class': 'cas l-costa'}, gL);
+    gB = nuovo('g', {}, gL);
     D.pezzi.forEach(function(p, i){ PZ.push(nuovo('path', {d: p[3], 'data-i': i, 'class': 'pz'}, gP)); });
     D.sintesi.forEach(function(s){ nuovo('path', {d: D.pezzi[s[2]][3], 'data-s': D.sintesi.indexOf(s), 'class': 'pz s'}, gS); });
-    D.bordi.forEach(function(b){ BO.push(nuovo('path', {d: b[2], 'class': 'bd'}, gB)); });
-    nuovo('path', {d: D.confini_reg, 'class': 'l-regione'}, svg);
-    nuovo('path', {d: D.contorno, 'class': 'l-costa'}, svg);
+    D.bordi.forEach(function(b){ BO.push(nuovo('path', {d: b[2], 'class': 'bd'}, gB)); BC.push(nuovo('path', {d: b[2], 'class': 'bd'}, gBc)); });
+    nuovo('path', {d: D.confini_reg, 'class': 'l-regione'}, gL);
+    nuovo('path', {d: D.contorno, 'class': 'l-costa'}, gL);
     gD = nuovo('g', {'class': 'distretti'}, svg); gD.style.display = 'none';
     gC = nuovo('g', {}, svg); gE = nuovo('g', {}, svg);
   }
@@ -116,6 +123,8 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
       }
       if (cl && reg >= 0 && pa[0] !== reg && pc[0] !== reg) cl = (cl === 'l-fasc' || cl === 'l-prov-s') ? 'l-fuori' : '';
       e.setAttribute('class', 'bd ' + cl); e.style.display = cl ? '' : 'none';
+      var cas = cl && cl !== 'l-prov' && cl !== 'l-fuori';
+      BC[k].setAttribute('class', 'bd cas ' + cl); BC[k].style.display = cas ? '' : 'none';
     });
     // capoluoghi delle province divise ed etichette, solo sulla regione
     gC.innerHTML = ''; gE.innerHTML = '';
