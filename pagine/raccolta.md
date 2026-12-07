@@ -56,9 +56,9 @@ pubblicati in una determinata annata selezionabile.
 
 Nel link qui sotto è infine possibile vedere sulla carta d'Italia, annata per annata, quali fascicoli
 sono in raccolta e quali mancano, e per ciascuna provincia la quota dei fascicoli accertati già
-raccolti. È la mappa dei fascicoli del censimento, aperta sulla vista della raccolta.
+raccolti.
 
-[La mappa della raccolta](mappa.html?vista=rac){: .marcato}
+[La mappa della raccolta](mappa-raccolta.md){: .marcato}
 
 ## Due regole sul conto delle pagine
 

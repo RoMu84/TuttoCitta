@@ -61,7 +61,7 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
 <div class="mf-annata mf-tempo"><span>Annata</span> <b id="mf-anno">…</b></div>
 <button type="button" id="mf-dopo" class="mf-tempo" aria-label="Annata successiva">▶</button>
 <input type="range" id="mf-cursore" class="mf-tempo" min="0" max="33" value="0" aria-label="Annata">
-<label class="mf-scelta">Colora per <select id="mf-vista">
+<label class="mf-scelta">Colora per <select id="mf-vista" data-vista="org">
 <option value="org">fascicolo</option><option value="col">colore della copertina</option>
 <option value="rac">censimento e raccolta</option><option value="sin">raccolta, sintesi per provincia</option>
 </select></label>
@@ -93,7 +93,8 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
 
 <script>
 (function(){
-  var NS = 'http://www.w3.org/2000/svg', D = null, j = 0, vista = 'org', reg = -1, dist = null;
+  var NS = 'http://www.w3.org/2000/svg', D = null, j = 0, reg = -1, dist = null;
+  var vista = document.getElementById('mf-vista').getAttribute('data-vista') || 'org';
   var svg = document.getElementById('mf-svg'), C = document.getElementById('mf-cursore'),
       anno = document.getElementById('mf-anno'), el = document.getElementById('mf-elenco'),
       ca = document.getElementById('mf-cambi'), sug = document.getElementById('mf-sugg'),
@@ -261,12 +262,16 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
     el.innerHTML = (mie.length ? mie.map(function(f){
       var st = f.prob ? ' <span class="stato">probabile</span>' : f.r ? ' <span class="stato r">in raccolta</span>' : ' <span class="stato">non in raccolta</span>';
       return '<li>' + chip(f) + esc(f.n) + (vista === 'org' && f.prob ? ' <em>(probabile)</em>' : '') + (vista === 'rac' ? st : '') +
-        '<small>' + esc(prov(f)) + '</small>' + (vista === 'col' && f.tipo ? '<small>' + esc(f.tipo) + (f.sp ? ', copertina ' + f.sp : '') + '</small>' : '') + '</li>';
+        '<small>' + esc(prov(f)) + parziali(f) + '</small>' + (vista === 'col' && f.tipo ? '<small>' + esc(f.tipo) + (f.sp ? ', copertina ' + f.sp : '') + '</small>' : '') + '</li>';
     }).join('') : '<li>Nessun fascicolo.</li>') +
       A.sp.filter(function(s){ return s[0] === reg; }).map(function(s){ return '<li><span class="chip st-v"></span>' + esc(D.nomi[s[1]]) + '<small>edizione speciale, non indicata sulla mappa</small></li>'; }).join('');
     tit2.textContent = 'Rispetto all\'annata prima';
     var c = prima ? cambi(prima.filter(function(f){ return f.reg === reg; }), mie) : ['Prima annata del censimento.'];
     ca.innerHTML = (c.length ? c : ['Nessun cambiamento.']).map(function(x){ return '<li>' + x + '</li>'; }).join('');
+  }
+  function parziali(f){
+    var q = (D.annate[j].pz || []).filter(function(x){ return D.nomi[x[1]] === f.n && D.pezzi[x[0]][0] === f.reg; });
+    return q.length ? ' e alcuni comuni di ' + q.map(function(x){ return esc(D.pezzi[x[0]][1]); }).join(', ') : '';
   }
   function aRegione(i){ reg = i; selR.value = i >= 0 ? D.regioni[i].s : ''; sug.hidden = true; mostra(); }
   function suggerisci(e){
@@ -276,7 +281,10 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
       if (f) h = '<b>' + esc(f.n) + '</b><br>' + esc(D.regioni[f.reg].n) + ' · ' + lungo(D.annate[j].a) + '<br>' + esc(prov(f)) +
         (f.tipo ? '<br>' + esc(f.tipo) + (f.sp ? ', copertina ' + f.sp : '') : '') +
         (f.prob ? '<br><em>uscita probabile, non confermata</em>' : '<br>' + (f.r ? 'in raccolta' : 'non in raccolta'));
-      else h = esc(D.pezzi[i][1]) + ': nessun fascicolo';
+      else {
+        h = '<b>' + esc(D.pezzi[i][1]) + '</b>: nessun fascicolo proprio';
+        (D.annate[j].pz || []).forEach(function(x){ if (x[0] === i) h += '<br>alcuni comuni compresi nel fascicolo ' + esc(D.nomi[x[1]]); });
+      }
     } else if (t.hasAttribute && t.hasAttribute('data-s')) {
       var s = D.sintesi[+t.getAttribute('data-s')], pc = s[3] ? Math.round(100 * s[4] / s[3]) : 0;
       h = '<b>' + esc(s[1]) + '</b><br>' + s[4] + ' su ' + s[3] + ' fascicoli accertati in raccolta (' + pc + '%)';
@@ -289,7 +297,8 @@ Nord e Sud, la linea tratteggiata indica che la divisione c'era, ma non il suo t
   function avvia(){
     costruisci();
     var q = new URLSearchParams(location.search);
-    if (['org', 'col', 'rac', 'sin'].indexOf(q.get('vista')) >= 0) { vista = q.get('vista'); selV.value = vista; }
+    if (['org', 'col', 'rac', 'sin'].indexOf(q.get('vista')) >= 0) vista = q.get('vista');
+    selV.value = vista;
     if (q.get('regione')) D.regioni.forEach(function(R, i){ if (R.s === q.get('regione')) reg = i; });
     if (reg >= 0) selR.value = D.regioni[reg].s;
     C.addEventListener('input', function(){ j = +C.value; mostra(); });
