@@ -11,13 +11,13 @@ bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
 
 <dl class="isad" markdown="1">
 <dt><span class="isad-n">3.1.1</span> Codice di riferimento</dt>
-<dd markdown="1">IT · collezione privata · TC</dd>
+<dd markdown="1">IT TC</dd>
 
 <dt><span class="isad-n">3.1.2</span> Titolo</dt>
 <dd markdown="1">Raccolta TuttoCittà R. Mura</dd>
 
 <dt><span class="isad-n">3.1.3</span> Date</dt>
-<dd markdown="1">Documenti: 1981–2015 (annate dalla 1981/82 alla 2014/15). Formazione della raccolta: dal 1993.</dd>
+<dd markdown="1">Documenti: 1981–2014 (annate dalla 1981/82 alla 2014/15: l'ultimo fascicolo, con 2015 in copertina, è datato dicembre 2014). Formazione della raccolta: dal 1993; in modo sistematico dall'agosto 2020.</dd>
 
 <dt><span class="isad-n">3.1.4</span> Livello di descrizione</dt>
 <dd markdown="1">Raccolta (collezione).</dd>
@@ -37,7 +37,7 @@ bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
 <dd markdown="1">I fascicoli TuttoCittà sono gli stradari annuali distribuiti dalla SEAT insieme alle Pagine Gialle, provincia per provincia, dal 1981 al 2014. Le loro vicende editoriali sono ricostruite nel resto di questo sito.</dd>
 
 <dt><span class="isad-n">3.2.3</span> Storia archivistica</dt>
-<dd markdown="1">Il primo fascicolo, Roma 87, entra in raccolta nel 1993; seguono, fra le annate 1993/94 e 1994/95, circa 90–95 fascicoli. La raccolta riprende in modo sistematico dalla seconda metà del 2020: a marzo 2021 conta 254 fascicoli, oggi 1.338. La crescita anno per anno è nella pagina della [raccolta](raccolta.md#la-crescita-della-raccolta).</dd>
+<dd markdown="1">Il primo fascicolo, Roma 87, entra in raccolta nel 1993; seguono, fra le annate 1993/94 e 1994/95, circa 90–95 fascicoli, raccolti per passione infantile e senza un inventario. La raccolta diventa sistematica nell'agosto 2020, con l'arrivo di un lotto di circa 150 fascicoli che si aggiungono a quelli già posseduti; la ricerca attiva comincia alla fine di gennaio 2021. A marzo 2021 la raccolta conta 254 fascicoli, oggi 1.338. La crescita anno per anno è nella pagina della [raccolta](raccolta.md#la-crescita-della-raccolta).</dd>
 
 <dt><span class="isad-n">3.2.4</span> Modalità di acquisizione</dt>
 <dd markdown="1">Acquisti e doni, quasi esclusivamente online.</dd>
@@ -74,7 +74,7 @@ bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
 <dd markdown="1">Italiano.</dd>
 
 <dt><span class="isad-n">3.4.4</span> Caratteristiche materiali e requisiti tecnici</dt>
-<dd markdown="1">Fascicoli a stampa in brossura, a copertina grossa o sottile. Conservati impilati in numerosi vani chiusi, al riparo da luce e polvere, divisi per fasce di annate, ogni fascia per regioni e ogni regione per province, in ordine alfabetico. In generale poco usati o come nuovi; talvolta sgualciture, qualche danno marginale alle copertine, soprattutto in quelle sottili; rarissime annotazioni a mano.</dd>
+<dd markdown="1">Fascicoli a stampa in un'unica segnatura, con legatura a punto metallico (due punti sul dorso), senza colla; copertina grossa o sottile. Conservati impilati in numerosi vani chiusi, al riparo da luce e polvere, divisi per fasce di annate, ogni fascia per regioni e ogni regione per province, in ordine alfabetico. In generale poco usati o come nuovi; talvolta sgualciture, qualche danno marginale alle copertine, soprattutto in quelle sottili; rarissime annotazioni a mano.</dd>
 
 <dt><span class="isad-n">3.4.5</span> Strumenti di ricerca</dt>
 <dd markdown="1">Questo sito: le pagine regionali, la [tabella della raccolta](tabella-raccolta.md), le ricerche per fascicolo, per copertina, per articolo e la [mappa della raccolta](mappa-raccolta.md). Il catalogo in formato csv: [catalogo.csv](../dati/catalogo.csv).</dd>
