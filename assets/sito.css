@@ -953,6 +953,12 @@ img.copertina.f97 { width:138px; }
 .cr-nota { font-size:13px; color:var(--tenue); margin:6px 0; }
 .cr-anche, .cr-rimando { font-size:14px; }
 .cr-link { margin:14px 0 4px; }
+dl.isad { margin:8px 0 18px; border-top:1px solid var(--bordo, #d8e2ec); }
+dl.isad dt { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:13px; font-weight:600;
+  letter-spacing:.02em; color:var(--scuro, #1b3550); margin:12px 0 2px; }
+dl.isad dt .isad-n { color:var(--tenue); font-weight:400; margin-right:4px; }
+dl.isad dd { margin:0 0 10px; padding-bottom:10px; border-bottom:1px solid var(--bordo, #d8e2ec); }
+dl.isad dd p { margin:0; }
 .cr-copia { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:13.5px; padding:5px 12px; border:1px solid #a9c8e6; border-radius:5px;
   background:var(--sup, #f3f6f9); color:inherit; cursor:pointer; }
 .cr-copia:hover { border-color:var(--oro); }

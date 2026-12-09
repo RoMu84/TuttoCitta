@@ -44,7 +44,8 @@ uscito.
   });
 
   var Q = new URLSearchParams(location.search),
-      DAL_LINK = {r: Q.get('regione') || '', p: Q.get('provincia') || '', a: Q.get('annata') || ''};
+      DAL_LINK = {r: Q.get('regione') || '', p: Q.get('provincia') || '', a: Q.get('annata') || ''},
+      DAL_CODICE = (Q.get('f') || '').toUpperCase();
   function etichettaAnnata(v){ var a = D && D.annate.filter(function(x){ return x[0] === v; })[0];
     return a ? a[1].replace('/', '-') : ''; }
   function aggiornaLink(){ scriviLink([['regione', R.value], ['provincia', P.value ? slugLink(P.value) : ''],
@@ -62,8 +63,22 @@ uscito.
         P.innerHTML = '<option value="">scegli…</option>' + d.province.map(function(p){
           return '<option>' + esc(p) + '</option>'; }).join('');
         P.disabled = false;
+        if (DAL_CODICE) dalCodice();
         if (DAL_LINK.p) dalLinkProvincia();
       }).catch(function(){ P.innerHTML = '<option value="">dati non disponibili</option>'; });
+  }
+  // Link col codice (?f=TC-MID-9091): regione e annata vengono dal codice, la provincia dai dati.
+  function dalCodice(){
+    var c = DAL_CODICE; DAL_CODICE = '';
+    var i = -1; D.F.forEach(function(f, k){ if (f.cod === c) i = k; });
+    if (i < 0) { E.innerHTML = avviso('Il codice ' + esc(c) + ' non corrisponde a nessun fascicolo.'); return; }
+    // fra le province in cui il fascicolo e principale, quella che ne ha meno (Monza per Milano Nord)
+    var f = D.F[i], prov = D.province.filter(function(p){
+      var v = D.P[p] && D.P[p][f.a]; return v && v.p && v.p.indexOf(i) >= 0; })
+      .sort(function(a, b){ return D.P[a][f.a].p.length - D.P[b][f.a].p.length; })[0];
+    if (!prov) { E.innerHTML = avviso('Il fascicolo ' + esc(f.t) + ' non è collegato a nessuna provincia.'); return; }
+    DAL_LINK.p = slugLink(prov);
+    DAL_LINK.a = D.annate.filter(function(x){ return x[0] === f.a; })[0][1].replace('/', '-');
   }
   // Il link aperto: regione, poi provincia, poi annata, ognuna dopo che la tendina e pronta.
   function dalLinkProvincia(){
@@ -107,6 +122,7 @@ uscito.
       + '<a href="../immagini/' + esc(f.img) + '"><img class="copertina' + rid + '" src="../immagini/'
       + esc(f.img) + '" alt="Copertina del fascicolo ' + esc(f.t) + '"></a>'
       + '<h3>' + esc(f.t) + '</h3></div><div class="cr-dati"><dl>'
+      + voce('Codice', f.cod)
       + voce('Annata', D.annate.filter(function(a){ return a[0] === f.a; })[0][1])
       + voce('Anno in copertina', f.anno)
       + voce('Spessore copertina', f.cop ? f.cop.charAt(0).toUpperCase() + f.cop.slice(1) : '')
@@ -161,7 +177,13 @@ uscito.
     h += '<p class="cr-rimando">Tutti i fascicoli della regione: <a href="' + D.slug + '.html">' + esc(D.regione) + '</a></p>';
     E.innerHTML = h;
   }
-  if (DAL_LINK.r) {
+  if (DAL_CODICE) {
+    fetch('../assets/codici.json').then(function(r){ return r.json(); }).then(function(cc){
+      var d = cc[DAL_CODICE];
+      if (!d) { E.innerHTML = avviso('Il codice ' + esc(DAL_CODICE) + ' non corrisponde a nessun fascicolo.'); DAL_CODICE = ''; return; }
+      R.value = d[0]; sceltaRegione();
+    });
+  } else if (DAL_LINK.r) {
     var opR = [].filter.call(R.options, function(o){ return o.value && o.value === slugLink(DAL_LINK.r); })[0];
     if (opR && !opR.disabled) { R.value = opR.value; sceltaRegione(); }
     else { DAL_LINK.p = DAL_LINK.a = ''; E.innerHTML = avviso('Il link porta a una regione che qui non trovo ('

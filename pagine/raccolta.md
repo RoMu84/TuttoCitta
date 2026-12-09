@@ -54,11 +54,19 @@ pubblicati in una determinata annata selezionabile.
 
 <hr class="oro">
 
-Nel link qui sotto è infine possibile vedere sulla carta d'Italia, annata per annata, quali fascicoli
+Nel link qui sotto è possibile vedere sulla carta d'Italia, annata per annata, quali fascicoli
 sono in raccolta e quali mancano, e per ciascuna provincia la quota dei fascicoli accertati già
 raccolti.
 
 [La mappa della raccolta](mappa-raccolta.md){: .marcato}
+
+<hr class="oro">
+
+Nel link qui sotto è infine possibile consultare la scheda della raccolta secondo lo standard
+archivistico internazionale ISAD(G), con il codice stabile assegnato a ogni fascicolo e il catalogo
+completo in formato csv, utilizzabile da biblioteche e archivi.
+
+[Scheda archivistica della raccolta](scheda-raccolta.md){: .marcato}
 
 ## Due regole sul conto delle pagine
 
