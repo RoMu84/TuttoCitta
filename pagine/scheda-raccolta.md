@@ -102,7 +102,7 @@ bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
 
 <dl class="isad" markdown="1">
 <dt><span class="isad-n">3.6.1</span> Note</dt>
-<dd markdown="1">La scala delle carte non è indicata nei fascicoli e cambia da tavola a tavola: nel catalogo è registrata come «Scale varie». Editore e direttore sono ricavati dall'anno di copertina; per gli anni di passaggio il catalogo riporta entrambi i nomi, da verificare sul colophon.</dd>
+<dd markdown="1">La scala delle carte non è indicata nei fascicoli e cambia da tavola a tavola: nel catalogo è registrata come «Scale varie». L'editore è ricavato dal mese di aggiornamento e dai colophon già verificati, il direttore dall'anno di copertina; dove restano due nomi, il fascicolo è da verificare sul colophon.</dd>
 
 <dt><span class="isad-n">3.7.1</span> Nota dell'archivista</dt>
 <dd markdown="1">Descrizione redatta da Roberto Mura con l'assistenza di Claude (Anthropic).</dd>
