@@ -45,7 +45,7 @@ uscito.
 
   var Q = new URLSearchParams(location.search),
       DAL_LINK = {r: Q.get('regione') || '', p: Q.get('provincia') || '', a: Q.get('annata') || ''},
-      DAL_CODICE = (Q.get('f') || '').toUpperCase();
+      DAL_CODICE = (Q.get('f') || '').toUpperCase(), SOLO = -1;
   function etichettaAnnata(v){ var a = D && D.annate.filter(function(x){ return x[0] === v; })[0];
     return a ? a[1].replace('/', '-') : ''; }
   function aggiornaLink(){ scriviLink([['regione', R.value], ['provincia', P.value ? slugLink(P.value) : ''],
@@ -77,7 +77,7 @@ uscito.
       var v = D.P[p] && D.P[p][f.a]; return v && v.p && v.p.indexOf(i) >= 0; })
       .sort(function(a, b){ return D.P[a][f.a].p.length - D.P[b][f.a].p.length; })[0];
     if (!prov) { E.innerHTML = avviso('Il fascicolo ' + esc(f.t) + ' non è collegato a nessuna provincia.'); return; }
-    DAL_LINK.p = slugLink(prov);
+    SOLO = i; DAL_LINK.p = slugLink(prov);
     DAL_LINK.a = D.annate.filter(function(x){ return x[0] === f.a; })[0][1].replace('/', '-');
   }
   // Il link aperto: regione, poi provincia, poi annata, ognuna dopo che la tendina e pronta.
@@ -95,9 +95,9 @@ uscito.
     else E.innerHTML = avviso(opz ? 'Annata ' + esc(opz.textContent) + ': scegline un\'altra dalla tendina.'
       : 'Il link porta a un\'annata che qui non trovo (' + esc(a) + '). Scegli l\'annata dalla tendina.');
   }
-  R.addEventListener('change', function(){ sceltaRegione(); aggiornaLink(); });
-  P.addEventListener('change', function(){ sceltaProvincia(); aggiornaLink(); });
-  A.addEventListener('change', function(){ sceltaAnnata(); aggiornaLink(); });
+  R.addEventListener('change', function(){ SOLO = -1; sceltaRegione(); aggiornaLink(); });
+  P.addEventListener('change', function(){ SOLO = -1; sceltaProvincia(); aggiornaLink(); });
+  A.addEventListener('change', function(){ SOLO = -1; sceltaAnnata(); aggiornaLink(); });
   function sceltaProvincia(){
     vuota(A, '—'); E.innerHTML = '';
     if (!P.value || !D) return;
@@ -162,10 +162,22 @@ uscito.
   function sceltaAnnata(){
     E.innerHTML = '';
     if (!A.value || !D) return;
-    var v = D.P[P.value][A.value], prov = P.value;
-    var h = v.p.length > 1 ? '<p class="cr-nota">In questa annata la provincia era divisa fra ' + v.p.length
-      + ' fascicoli.</p>' : '';
-    v.p.forEach(function(i){ h += scheda(i, prov); });
+    var v = D.P[P.value][A.value], prov = P.value, h = '';
+    // Arrivati col codice (?f=) si mostra solo quel fascicolo; gli altri della stessa provincia e
+    // annata restano nominati, ciascuno col suo link (Roberto, 9 dicembre 2026).
+    if (SOLO >= 0 && v.p.indexOf(SOLO) >= 0 && v.p.length > 1) {
+      h += scheda(SOLO, prov);
+      h += '<p class="cr-anche">Nella stessa annata la provincia di ' + esc(prov) + ' era divisa anche con: '
+        + v.p.filter(function(i){ return i !== SOLO; }).map(function(i){
+            var f = D.F[i];
+            return f.r && f.cod ? '<a href="?f=' + f.cod + '"><b>' + esc(f.t) + '</b></a>'
+              : '<b>' + esc(f.t) + '</b>, non in raccolta';
+          }).join('; ') + '.</p>';
+    } else {
+      h += v.p.length > 1 ? '<p class="cr-nota">In questa annata la provincia era divisa fra ' + v.p.length
+        + ' fascicoli.</p>' : '';
+      v.p.forEach(function(i){ h += scheda(i, prov); });
+    }
     if (v.x.length) {
       h += '<p class="cr-anche">Comuni della provincia di ' + esc(prov) + ' compaiono anche in: '
         + v.x.map(function(i){
