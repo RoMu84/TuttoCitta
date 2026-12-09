@@ -59,6 +59,10 @@ body { margin:0; color:var(--testo); background:#fff; line-height:1.7;
 .testata.raccolta .menu a:hover, .testata.raccolta .menu .apri:hover { color:#000; border-bottom-color:var(--scuro); }
 .testata.raccolta .menu .apri:focus-visible { outline-color:var(--scuro); }
 .testata.raccolta .menu .stacco::before { background:var(--scuro); }
+/* Con la «Scheda archivistica» nella testata (9 dicembre 2026) la riga della raccolta e piu lunga:
+   fra 1000 e 1180 pixel si stringono un poco gli spazi, perche resti su una riga sola. */
+@media (min-width:1001px) and (max-width:1180px){ .testata.raccolta .menu { gap:9px; }
+  .testata.raccolta .menu a { letter-spacing:0; } }
 .testata.raccolta .tendina { border-top-color:var(--scuro); }
 .testata.raccolta .tendina a { color:var(--testo); }
 .testata.raccolta .tendina a:hover { color:var(--scuro); }
@@ -921,16 +925,17 @@ table.cl td.cl-m { display:none; }
 .cr-scheda.cr-assente { background:#f7f9fb; color:var(--tenue); }
 .cr-testa { display:flex; gap:20px; align-items:flex-start; }
 /* La copertina con il titolo del fascicolo sotto, in maiuscolo, nella colonna di sinistra. */
-.cr-cop { flex:none; width:190px; text-align:center; }
-.cr-cop img.copertina { width:172px; margin:0 auto; }
-.cr-cop img.copertina.ridotta { width:107px; }
+/* Copertina piu grande del 20% (Roberto, 9 dicembre 2026): 172 -> 206, ridotta 107 -> 128, f97 158 -> 190. */
+.cr-cop { flex:none; width:228px; text-align:center; }
+.cr-cop img.copertina { width:206px; margin:0 auto; }
+.cr-cop img.copertina.ridotta { width:128px; }
 /* I fascicoli in formato 226 x 274, dal «97» in copertina al 2009/2010 prima del formato ridotto:
    la miniatura e in scala con i 246 x 280 degli anni prima (226/246, l'8% in meno), che sia la
    copertina vera o il segnaposto (Ricercato1a, Dubbio). Classe f97, decisa dai generatori col
    formato (Roberto, 14 novembre 2026). */
 img.copertina.f97 { width:138px; }
 .fasc-scheda img.copertina.f97 { width:101px; }
-.cr-cop img.copertina.f97 { width:158px; }
+.cr-cop img.copertina.f97 { width:190px; }
 .cr-cop h3 { margin:10px 0 0; font-size:15px; line-height:1.3; text-transform:uppercase; letter-spacing:.02em;
   overflow-wrap:anywhere; }
 .cr-dati { flex:1 1 auto; min-width:0; }
