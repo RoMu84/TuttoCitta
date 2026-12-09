@@ -952,6 +952,12 @@ img.copertina.f97 { width:138px; }
 .cr-comuni .perno { color:var(--oro); font-weight:400; padding:0 2px; }
 .cr-nota { font-size:13px; color:var(--tenue); margin:6px 0; }
 .cr-anche, .cr-rimando { font-size:14px; }
+.cr-link { margin:14px 0 4px; }
+.cr-copia { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:13.5px; padding:5px 12px; border:1px solid #a9c8e6; border-radius:5px;
+  background:var(--sup, #f3f6f9); color:inherit; cursor:pointer; }
+.cr-copia:hover { border-color:var(--oro); }
+.cr-copia:focus-visible { outline:2px solid var(--oro); outline-offset:1px; }
+.cr-avviso { font-size:14px; margin:10px 0; padding:8px 12px; border-left:3px solid var(--oro); background:var(--sup, #f3f6f9); }
 /* «Cerca le copertine per provincia» (13 novembre 2026): le copertine in fila, alla misura di quella
    in cima alle pagine regionali (220 pixel, con la sua ombra: cinque per riga gia a 1280 pixel di
    finestra, con la barra di scorrimento), quelle in formato 226 x 274 in scala (202), quelle in

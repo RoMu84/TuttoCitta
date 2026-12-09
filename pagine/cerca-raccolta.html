@@ -54,10 +54,41 @@ uscito.</p>
 (function(){
   var R = document.getElementById('cr-regione'), P = document.getElementById('cr-provincia'),
       A = document.getElementById('cr-annata'), E = document.getElementById('cr-esito'), D = null;
+
+  function slugLink(s){ return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+  function scriviLink(coppie){
+    var q = coppie.filter(function(c){ return c[1]; })
+      .map(function(c){ return c[0] + '=' + encodeURIComponent(c[1]); }).join('&');
+    try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '')); } catch (e) {}
+  }
+  function avviso(testo){ return '<p class="cr-avviso">' + testo + '</p>'; }
+  function pulsanteLink(cosa){
+    return '<p class="cr-link"><button type="button" class="cr-copia" data-testo="Copia il link a questa '
+      + cosa + '">Copia il link a questa ' + cosa + '</button></p>'; }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.cr-copia') : null; if (!b) return;
+    var u = location.href, fatto = function(){
+      b.textContent = 'Link copiato'; setTimeout(function(){ b.textContent = b.getAttribute('data-testo'); }, 2000); };
+    function vecchioModo(){
+      var t = document.createElement('textarea'); t.value = u; t.setAttribute('readonly', '');
+      t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); fatto(); } catch (x) {} document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(fatto, vecchioModo);
+    else vecchioModo();
+  });
+
+  var Q = new URLSearchParams(location.search),
+      DAL_LINK = {r: Q.get('regione') || '', p: Q.get('provincia') || '', a: Q.get('annata') || ''};
+  function etichettaAnnata(v){ var a = D && D.annate.filter(function(x){ return x[0] === v; })[0];
+    return a ? a[1].replace('/', '-') : ''; }
+  function aggiornaLink(){ scriviLink([['regione', R.value], ['provincia', P.value ? slugLink(P.value) : ''],
+    ['annata', A.value ? etichettaAnnata(A.value) : '']]); }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function vuota(sel, testo){ sel.innerHTML = '<option value="">' + testo + '</option>'; sel.disabled = true; }
-  R.addEventListener('change', function(){
+  function sceltaRegione(){
     vuota(P, '—'); vuota(A, '—'); E.innerHTML = ''; D = null;
     if (!R.value) return;
     P.innerHTML = '<option value="">caricamento…</option>';
@@ -67,9 +98,28 @@ uscito.</p>
         P.innerHTML = '<option value="">scegli…</option>' + d.province.map(function(p){
           return '<option>' + esc(p) + '</option>'; }).join('');
         P.disabled = false;
+        if (DAL_LINK.p) dalLinkProvincia();
       }).catch(function(){ P.innerHTML = '<option value="">dati non disponibili</option>'; });
-  });
-  P.addEventListener('change', function(){
+  }
+  // Il link aperto: regione, poi provincia, poi annata, ognuna dopo che la tendina e pronta.
+  function dalLinkProvincia(){
+    var p = DAL_LINK.p, a = DAL_LINK.a; DAL_LINK.p = DAL_LINK.a = '';
+    var nome = D.province.filter(function(x){ return slugLink(x) === slugLink(p); })[0];
+    if (!nome) { E.innerHTML = avviso('Il link porta a una provincia che qui non trovo (' + esc(p)
+      + '): forse il nome è cambiato. Scegli la provincia dalla tendina.'); return; }
+    P.value = nome; sceltaProvincia();
+    if (!a) return;
+    var b = a.replace(/^(19|20)(?=\d\d-)/, ''), voce = D.annate.filter(function(x){
+      return x[1].replace('/', '-') === a || x[0].replace('/', '-') === b; })[0];
+    var opz = voce && [].filter.call(A.options, function(o){ return o.textContent.indexOf(voce[1]) === 0; })[0];
+    if (opz && !opz.disabled) { A.value = voce[0]; sceltaAnnata(); }
+    else E.innerHTML = avviso(opz ? 'Annata ' + esc(opz.textContent) + ': scegline un\'altra dalla tendina.'
+      : 'Il link porta a un\'annata che qui non trovo (' + esc(a) + '). Scegli l\'annata dalla tendina.');
+  }
+  R.addEventListener('change', function(){ sceltaRegione(); aggiornaLink(); });
+  P.addEventListener('change', function(){ sceltaProvincia(); aggiornaLink(); });
+  A.addEventListener('change', function(){ sceltaAnnata(); aggiornaLink(); });
+  function sceltaProvincia(){
     vuota(A, '—'); E.innerHTML = '';
     if (!P.value || !D) return;
     var per = D.P[P.value] || {};
@@ -83,7 +133,7 @@ uscito.</p>
                 : '<option disabled>' + a[1] + ' — non in raccolta' + (dubbia ? ' - esistenza dubbia' : '') + '</option>';
     }).join('');
     A.disabled = false;
-  });
+  }
   function voce(et, val){ return val ? '<dt>' + et + '</dt><dd>' + esc(val) + '</dd>' : ''; }
   function scheda(i, prov){
     var f = D.F[i];
@@ -129,7 +179,7 @@ uscito.</p>
     });
     return h + '</div>';
   }
-  A.addEventListener('change', function(){
+  function sceltaAnnata(){
     E.innerHTML = '';
     if (!A.value || !D) return;
     var v = D.P[P.value][A.value], prov = P.value;
@@ -143,9 +193,16 @@ uscito.</p>
             return '<b>' + esc(f.t) + '</b> (' + esc(cc.join(', ')) + ')' + (f.r ? '' : ', non in raccolta');
           }).join('; ') + '.</p>';
     }
+    h += pulsanteLink('scheda');
     h += '<p class="cr-rimando">Tutti i fascicoli della regione: <a href="' + D.slug + '.html">' + esc(D.regione) + '</a></p>';
     E.innerHTML = h;
-  });
+  }
+  if (DAL_LINK.r) {
+    var opR = [].filter.call(R.options, function(o){ return o.value && o.value === slugLink(DAL_LINK.r); })[0];
+    if (opR && !opR.disabled) { R.value = opR.value; sceltaRegione(); }
+    else { DAL_LINK.p = DAL_LINK.a = ''; E.innerHTML = avviso('Il link porta a una regione che qui non trovo ('
+      + esc(DAL_LINK.r) + '). Scegli la regione dalla tendina.'); }
+  }
 })();
 </script>
 </main>
