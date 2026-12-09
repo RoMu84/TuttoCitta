@@ -30,6 +30,18 @@ Il testo di riferimento è il [riassunto della licenza in
 italiano](https://creativecommons.org/licenses/by/4.0/deed.it), che rimanda al
 [codice legale completo](https://creativecommons.org/licenses/by/4.0/legalcode.it).
 
+## Come citare un singolo fascicolo
+
+Per citare un fascicolo TuttoCittà, per esempio in una bibliografia, bastano il nome come compare in
+copertina, l'editore indicato nel colophon, l'anno e il codice del fascicolo:
+
+> *Milano e dintorni 90*, TuttoCittà, STET S.p.A., 1990 (TC-MID-9091).
+
+Il nome, l'editore e il codice di ogni fascicolo sono nel file [catalogo.csv](../dati/catalogo.csv).
+Se si usano anche i dati del censimento su quel fascicolo, va citato il dataset: Mura, Roberto (2026).
+*TuttoCittà: ricostruzione della storia editoriale (1981-2014)*. Zenodo.
+[10.5281/zenodo.21820762](https://doi.org/10.5281/zenodo.21820762).
+
 ## Dati di terzi usati nella mappa
 
 La [mappa dei fascicoli](mappa.md) usa i confini delle province dell'ISTAT (confini delle unità

@@ -50,6 +50,11 @@ function unici(k){ var s={}; dati.forEach(function(d){ if(d[k]) s[d[k]]=1; }); r
 function ordinaAnnate(a){ return a.sort(function(x,y){
   var fx=+x.slice(0,2), fy=+y.slice(0,2);
   return (fx>=80?0:1)-(fy>=80?0:1) || fx-fy; }); }
+/* 9 dicembre 2026: il codice stabile sotto il nome; se il fascicolo e in raccolta porta alla sua scheda. */
+var conScheda={};
+fetch('../assets/codici.json').then(function(r){return r.json();})
+  .then(function(c){ Object.keys(c).forEach(function(k){ if(c[k][2]) conScheda[k]=1; }); if(dati.length) mostra(); })
+  .catch(function(){});
 fetch('../dati/fascicoli_lungo.csv').then(function(r){return r.text();}).then(function(t){
   dati=parseCSV(t);
   opzioni(reg, unici('regione'), 'scegli…');
@@ -82,7 +87,10 @@ function mostra(){
         var extra=(x.denominazione && x.denominazione!==x.fascicolo)
           ? '<br><span class="dim">censito come: '+x.fascicolo+'</span>' : '';
         var quad=x.colore_esadecimale ? '<span class="pastiglia" style="background:'+x.colore_esadecimale+'"></span> ' : '';
-        return '<tr><td class="cf-r">'+x.regione+'</td><td class="cf-f"><b>'+nome+'</b>'+extra+'</td>'
+        var cod=!x.codice ? '' : '<br><span class="cf-cod">'+(conScheda[x.codice]
+          ? '<a href="cerca-raccolta.html?f='+x.codice+'" title="La scheda del fascicolo nella raccolta">'+x.codice+'</a>'
+          : x.codice)+'</span>';
+        return '<tr><td class="cf-r">'+x.regione+'</td><td class="cf-f"><b>'+nome+'</b>'+extra+cod+'</td>'
           + '<td class="cf-a">'+x.annata+'</td><td class="cf-c">'+(x.anno_copertina||'—')+'</td>'
           + '<td class="cf-t">'+(x.tipo_copertina ? quad+x.tipo_copertina : '—')+'</td>'
           + '<td class="cf-s">'+x.stato.replace(/_/g,' ')+'</td></tr>';
@@ -95,6 +103,8 @@ function mostra(){
 **Come leggere i risultati.** Lo stato *pubblicato* indica un fascicolo accertato; *probabile non
 confermato* una pubblicazione ritenuta probabile ma non verificata; *non pubblicato* un fascicolo che non
 uscì, perché le province erano raggruppate diversamente oppure perché la cartografia era confluita nelle
-Pagine Gialle. Il quadratino accanto al tipo di copertina riprende il colore della serie.
+Pagine Gialle. Il quadratino accanto al tipo di copertina riprende il colore della serie. Sotto il nome
+compare il [codice del fascicolo](edizioni.md#i-codici-dei-fascicoli); per i fascicoli in raccolta è un
+collegamento alla loro scheda.
 
 I dati provengono da [`fascicoli_lungo.csv`](../dati/fascicoli_lungo.csv).

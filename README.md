@@ -80,6 +80,7 @@ CONTROLLI.md                   rapporto di integrità generato dai dati
 | `colore_esadecimale` | colore con cui la cella è codificata nel foglio originale |
 | `ambito` | `intero`, `dintorni` o `provincia`: se il fascicolo copriva la provincia intera, i soli dintorni del capoluogo o la sola provincia senza il capoluogo; non dipende dal titolo |
 | `nota` | spiegazione della cella, quando serve — per esempio i fascicoli rilegati dentro le Pagine Gialle |
+| `codice` | codice stabile del fascicolo (`TC-MID-9091`: serie e annata), vuoto per i fascicoli non pubblicati; la regola è nella pagina «Edizioni» del sito |
 
 ## Convenzioni di lettura
 

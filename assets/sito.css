@@ -953,6 +953,9 @@ img.copertina.f97 { width:138px; }
 .cr-nota { font-size:13px; color:var(--tenue); margin:6px 0; }
 .cr-anche, .cr-rimando { font-size:14px; }
 .cr-link { margin:14px 0 4px; }
+.cf-cod, .mf-cod { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12px;
+  color:var(--tenue); letter-spacing:.02em; white-space:nowrap; }
+.cf-cod a, .mf-cod a { color:inherit; }
 dl.isad { margin:8px 0 18px; border-top:1px solid var(--bordo, #d8e2ec); }
 dl.isad dt { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:13px; font-weight:600;
   letter-spacing:.02em; color:var(--scuro, #1b3550); margin:12px 0 2px; }
