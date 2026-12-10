@@ -5,7 +5,7 @@ ISAD(G), nella seconda edizione del 2000: le stesse voci, nello stesso ordine, c
 biblioteche descrivono un fondo o una collezione. Ogni fascicolo ha un codice stabile, del tipo
 `TC-MID-9091`, che compare nella scheda di [Cerca un fascicolo nella raccolta](cerca-raccolta.md) e che
 non cambia anche se il censimento viene corretto; il catalogo completo, coi campi di una scheda
-bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
+bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche e archivi](biblioteche.md).
 
 ## Area dell'identificazione
 
@@ -77,7 +77,7 @@ bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
 <dd markdown="1">Fascicoli a stampa in un'unica segnatura, con legatura a punto metallico (due punti sul dorso), senza colla; copertina grossa o sottile. Conservati impilati in numerosi vani chiusi, al riparo da luce e polvere, divisi per fasce di annate, ogni fascia per regioni e ogni regione per province, in ordine alfabetico. In generale poco usati o come nuovi; talvolta sgualciture, qualche danno marginale alle copertine, soprattutto in quelle sottili; rarissime annotazioni a mano.</dd>
 
 <dt><span class="isad-n">3.4.5</span> Strumenti di ricerca</dt>
-<dd markdown="1">Questo sito: le pagine regionali, la [tabella della raccolta](tabella-raccolta.md), le ricerche per fascicolo, per copertina, per articolo e la [mappa della raccolta](mappa-raccolta.md). Il catalogo in formato csv: [catalogo.csv](../dati/catalogo.csv).</dd>
+<dd markdown="1">Questo sito: le pagine regionali, la [tabella della raccolta](tabella-raccolta.md), le ricerche per fascicolo, per copertina, per articolo e la [mappa della raccolta](mappa-raccolta.md). Il catalogo dei fascicoli, in CSV, Excel e MARC 21: pagina [Per biblioteche e archivi](biblioteche.md).</dd>
 
 </dl>
 
@@ -111,6 +111,6 @@ bibliografica, è nel file [catalogo.csv](../dati/catalogo.csv).
 <dd markdown="1">ISAD(G): General International Standard Archival Description, 2ª edizione, International Council on Archives, 2000.</dd>
 
 <dt><span class="isad-n">3.7.3</span> Data della descrizione</dt>
-<dd markdown="1">9 dicembre 2026; consistenza aggiornata al 9 dicembre 2026.</dd>
+<dd markdown="1">9 dicembre 2026; consistenza aggiornata al 10 dicembre 2026.</dd>
 
 </dl>

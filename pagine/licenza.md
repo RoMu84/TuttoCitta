@@ -37,7 +37,8 @@ copertina, l'editore indicato nel colophon, l'anno e il codice del fascicolo:
 
 > *Milano e dintorni 90*, TuttoCittà, STET S.p.A., 1990 (TC-MID-9091).
 
-Il nome, l'editore e il codice di ogni fascicolo sono nel file [catalogo.csv](../dati/catalogo.csv).
+Il nome, l'editore e il codice di ogni fascicolo sono nel catalogo dei fascicoli, che si scarica dalla
+pagina [Per biblioteche e archivi](biblioteche.md).
 Se si usano anche i dati del censimento su quel fascicolo, va citato il dataset: Mura, Roberto (2026).
 *TuttoCittà: ricostruzione della storia editoriale (1981-2014)*. Zenodo.
 [10.5281/zenodo.21820762](https://doi.org/10.5281/zenodo.21820762).

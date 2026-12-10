@@ -44,5 +44,4 @@ corretto. Il codice si legge in tre parti:
 Il codice compare nella [ricerca fra i fascicoli](cerca-fascicoli.md), nella
 [mappa dei fascicoli](mappa.md) e, per i fascicoli in raccolta, nella loro
 [scheda](cerca-raccolta.md). L'elenco completo, con i dati bibliografici di ciascun fascicolo, è nel
-file [catalogo.csv](../dati/catalogo.csv), descritto nella
-[scheda archivistica della raccolta](scheda-raccolta.md).
+catalogo che si scarica dalla pagina [Per biblioteche e archivi](biblioteche.md).

@@ -37,6 +37,8 @@ dati/
   comuni_per_fascicolo.csv     indice delle località mappate, per decennio
   raccolta_storia.csv          fascicoli in raccolta, col primo punto di controllo in cui c'erano
   catalogo.csv                 catalogo per biblioteche: codice stabile, titolo, editore, direttore, formato
+  catalogo.xlsx                lo stesso catalogo in Excel, col dizionario dei campi
+  catalogo-marc.xml            lo stesso catalogo in MARCXML (MARC 21), un record per fascicolo
   <regione>_fascicoli.csv      censimento di dettaglio: un fascicolo per riga
   <regione>_cartografia.csv    censimento di dettaglio: una città cartografata per riga
   <regione>_articoli.csv       censimento di dettaglio: un titolo della rubrica per riga
