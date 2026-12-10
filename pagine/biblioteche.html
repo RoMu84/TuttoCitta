@@ -80,19 +80,19 @@ lo standard ISAD(G).</p>
 <td><a href="../dati/catalogo.csv">catalogo.csv</a></td>
 <td>CSV, UTF-8, separato da virgole</td>
 <td>una riga per fascicolo, coi campi descritti qui sotto</td>
-<td>508 kB</td>
+<td>577 kB</td>
 </tr>
 <tr>
 <td><a href="../dati/catalogo.xlsx">catalogo.xlsx</a></td>
 <td>Excel</td>
 <td>lo stesso catalogo, con il dizionario dei campi in un foglio a parte</td>
-<td>207 kB</td>
+<td>215 kB</td>
 </tr>
 <tr>
 <td><a href="../dati/catalogo-marc.xml">catalogo-marc.xml</a></td>
 <td>MARCXML (MARC 21)</td>
 <td>un record bibliografico per fascicolo, come materiale cartografico</td>
-<td>3,5 MB</td>
+<td>3,8 MB</td>
 </tr>
 <tr>
 <td><a href="../dati/fascicoli_lungo.csv">fascicoli_lungo.csv</a></td>
@@ -190,6 +190,12 @@ sono riportate.</p>
 <td>MARC 500</td>
 </tr>
 <tr>
+<td><code>stampatore</code></td>
+<td>Lo stampatore come è scritto nel colophon: sempre la ILTE di Moncalieri, dal 2013 col nome Rotosud.</td>
+<td>Stampa ILTE - Moncalieri (Torino)</td>
+<td>ISBD area 4; MARC 264 #3</td>
+</tr>
+<tr>
 <td><code>scala</code></td>
 <td>Sempre «Scale varie»: la scala non è indicata e cambia da tavola a tavola.</td>
 <td>Scale varie</td>
@@ -250,7 +256,7 @@ sono riportate.</p>
 (leader 06 = e, 007 e 008 per un atlante a stampa). I record sono a livello minimo (leader 17 = 7) e
 senza punteggiatura ISBD (leader 18 = c): vanno rivisti secondo le regole del catalogo che li accoglie.
 Il codice del fascicolo è nel campo 001 e nel 024; il titolo nel 245, la scala nel 255, editore e data nel
-264, pagine e formato nel 300, la collana nel 490, la regione nel 651; serie, annata, mese di
+264 (secondo indicatore 1), lo stampatore in un secondo 264 (secondo indicatore 3), pagine e formato nel 300, la collana nel 490, la regione nel 651; serie, annata, mese di
 aggiornamento, direttore, dicitura del colophon, copertina e presenza nella raccolta sono note 500. Dove
 la data non è nota il 264 la riporta fra parentesi quadre col punto interrogativo; dove l'editore non è
 ancora verificato riporta le due possibilità.</p>

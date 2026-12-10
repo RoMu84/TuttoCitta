@@ -11,9 +11,9 @@ lo standard ISAD(G).
 
 | File | Formato | Contenuto | Peso |
 |---|---|---|---|
-| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 508 kB |
-| [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 207 kB |
-| [catalogo-marc.xml](../dati/catalogo-marc.xml) | MARCXML (MARC 21) | un record bibliografico per fascicolo, come materiale cartografico | 3,5 MB |
+| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 577 kB |
+| [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 215 kB |
+| [catalogo-marc.xml](../dati/catalogo-marc.xml) | MARCXML (MARC 21) | un record bibliografico per fascicolo, come materiale cartografico | 3,8 MB |
 | [fascicoli_lungo.csv](../dati/fascicoli_lungo.csv) | CSV, UTF-8 | il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati | 415 kB |
 
 I file sono aggiornati al 10 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
@@ -38,6 +38,7 @@ sono riportate.
 | `editore` | Editore, in forma normalizzata; «A oppure B» se non è ancora verificato. | STET S.p.A. | ISBD area 4; MARC 264 $b |
 | `dicitura_editore` | L’editore come è scritto nel colophon. | EDITORE STET S.p.A. | MARC 500 |
 | `direttore` | Direttore responsabile indicato nel colophon. | Michele Torre | MARC 500 |
+| `stampatore` | Lo stampatore come è scritto nel colophon: sempre la ILTE di Moncalieri, dal 2013 col nome Rotosud. | Stampa ILTE - Moncalieri (Torino) | ISBD area 4; MARC 264 #3 |
 | `scala` | Sempre «Scale varie»: la scala non è indicata e cambia da tavola a tavola. | Scale varie | ISBD area 3; MARC 255 $a |
 | `pagine` | Numero delle pagine, per i fascicoli in raccolta. | 160 | ISBD area 5; MARC 300 $a |
 | `dimensioni` | Formato, per i fascicoli in raccolta. | 246 x 280 mm | ISBD area 5; MARC 300 $c |
@@ -54,7 +55,7 @@ Il file MARCXML contiene un record per fascicolo, con il tipo di record del mate
 (leader 06 = e, 007 e 008 per un atlante a stampa). I record sono a livello minimo (leader 17 = 7) e
 senza punteggiatura ISBD (leader 18 = c): vanno rivisti secondo le regole del catalogo che li accoglie.
 Il codice del fascicolo è nel campo 001 e nel 024; il titolo nel 245, la scala nel 255, editore e data nel
-264, pagine e formato nel 300, la collana nel 490, la regione nel 651; serie, annata, mese di
+264 (secondo indicatore 1), lo stampatore in un secondo 264 (secondo indicatore 3), pagine e formato nel 300, la collana nel 490, la regione nel 651; serie, annata, mese di
 aggiornamento, direttore, dicitura del colophon, copertina e presenza nella raccolta sono note 500. Dove
 la data non è nota il 264 la riporta fra parentesi quadre col punto interrogativo; dove l'editore non è
 ancora verificato riporta le due possibilità.

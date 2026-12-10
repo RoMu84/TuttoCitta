@@ -31,7 +31,7 @@ bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche 
 
 <dl class="isad" markdown="1">
 <dt><span class="isad-n">3.2.1</span> Soggetto produttore</dt>
-<dd markdown="1">Roberto Mura, che ha formato la raccolta. Editore dei fascicoli: SEAT, con le diverse ragioni sociali riportate nel colophon (Edizioni SEAT, STET S.p.A., SEAT S.p.A., SEAT Pagine Gialle S.p.A., SEAT Pagine Gialle Italia S.p.A.).</dd>
+<dd markdown="1">Roberto Mura, che ha formato la raccolta. Editore dei fascicoli: SEAT, con le diverse ragioni sociali riportate nel colophon (Edizioni SEAT, STET S.p.A., SEAT S.p.A., SEAT Pagine Gialle S.p.A., SEAT Pagine Gialle Italia S.p.A.). Stampatore, per tutta la serie: ILTE di Moncalieri (Torino), dal 2013 col nome Rotosud S.p.A. (gruppo ILTE).</dd>
 
 <dt><span class="isad-n">3.2.2</span> Storia istituzionale / biografica</dt>
 <dd markdown="1">I fascicoli TuttoCittà sono gli stradari annuali distribuiti dalla SEAT insieme alle Pagine Gialle, provincia per provincia, dal 1981 al 2014. Le loro vicende editoriali sono ricostruite nel resto di questo sito.</dd>
