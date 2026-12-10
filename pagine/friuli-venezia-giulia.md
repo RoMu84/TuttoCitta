@@ -336,20 +336,20 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
 <h3 id="articoli-06-07">Annata 06/07</h3>
 <dl class="articoli">
   <dt>Gorizia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2006 non è in raccolta</dd>
   <dt>Trieste</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2006 non è in raccolta</dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2006 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-07-08">Annata 07/08</h3>
 <dl class="articoli">
   <dt>Gorizia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 07 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2007 non è in raccolta</dd>
   <dt>Trieste</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 07 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2007 non è in raccolta</dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 07 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2007 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-08-09">Annata 08/09</h3>
 <dl class="articoli">
@@ -367,7 +367,7 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
   <dt>Trieste</dt>
   <dd><em>Nessun articolo</em></dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 09/10 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2009/2010 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-10-11">Annata 10/11</h3>
 <dl class="articoli">
@@ -385,25 +385,25 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
   <dt>Trieste</dt>
   <dd><em>Nessun articolo</em></dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 11/12 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2011/2012 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-12-13">Annata 12/13</h3>
 <dl class="articoli">
   <dt>Gorizia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2012/2013 non è in raccolta</dd>
   <dt>Trieste</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2012/2013 non è in raccolta</dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2012/2013 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-13-14">Annata 13/14</h3>
 <dl class="articoli">
   <dt>Gorizia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2013/2014 non è in raccolta</dd>
   <dt>Trieste</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Gorizia - Trieste 2013/2014 non è in raccolta</dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2013/2014 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-14-15">Annata 14/15</h3>
 <dl class="articoli">
@@ -412,7 +412,7 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
   <dt>Trieste</dt>
   <dd>La città che cambia. Trieste: con Urbi et Horti semina e raccolto diventano social</dd>
   <dt>Udine</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 14/15 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Udine 2014/2015 non è in raccolta</dd>
 </dl>
 
 ## I dati

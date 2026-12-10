@@ -80,13 +80,13 @@ lo standard ISAD(G).</p>
 <td><a href="../dati/catalogo.csv">catalogo.csv</a></td>
 <td>CSV, UTF-8, separato da virgole</td>
 <td>una riga per fascicolo, coi campi descritti qui sotto</td>
-<td>586 kB</td>
+<td>589 kB</td>
 </tr>
 <tr>
 <td><a href="../dati/catalogo.xlsx">catalogo.xlsx</a></td>
 <td>Excel</td>
 <td>lo stesso catalogo, con il dizionario dei campi in un foglio a parte</td>
-<td>216 kB</td>
+<td>225 kB</td>
 </tr>
 <tr>
 <td><a href="../dati/catalogo-marc.xml">catalogo-marc.xml</a></td>
@@ -126,8 +126,14 @@ sono riportate.</p>
 <tr>
 <td><code>titolo</code></td>
 <td>Titolo come compare in copertina.</td>
-<td>Milano e dintorni 90</td>
+<td>Milano e dintorni 1990</td>
 <td>ISBD area 1; MARC 245 $a</td>
+</tr>
+<tr>
+<td><code>edizione</code></td>
+<td>Dicitura di edizione della copertina, dove c’è: i fascicoli del nuovo layout di inizio anni novanta, da Cuneo 1990 ad Asti 1991, portano «NUOVO! Edizione 1990», «Edizione 90/91» o «Edizione 1991».</td>
+<td>Edizione 1990</td>
+<td>ISBD area 2; MARC 250 $a</td>
 </tr>
 <tr>
 <td><code>serie</code></td>
@@ -255,7 +261,7 @@ sono riportate.</p>
 <p>Il file MARCXML contiene un record per fascicolo, con il tipo di record del materiale cartografico
 (leader 06 = e, 007 e 008 per un atlante a stampa). I record sono a livello minimo (leader 17 = 7) e
 senza punteggiatura ISBD (leader 18 = c): vanno rivisti secondo le regole del catalogo che li accoglie.
-Il codice del fascicolo è nel campo 001 e nel 024; il titolo nel 245, la scala nel 255, editore e data nel
+Il codice del fascicolo è nel campo 001 e nel 024; il titolo nel 245, la dicitura di edizione (dove c'è) nel 250, la scala nel 255, editore e data nel
 264 (secondo indicatore 1), lo stampatore in un secondo 264 (secondo indicatore 3), pagine e formato nel 300, la collana nel 490, la regione nel 651; serie, annata, mese di
 aggiornamento, direttore, dicitura del colophon, copertina e presenza nella raccolta sono note 500. Dove
 la data non è nota il 264 la riporta fra parentesi quadre col punto interrogativo; dove l'editore non è

@@ -445,22 +445,22 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
 <h3 id="articoli-06-07">Annata 06/07</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2006 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2006 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2006 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2006 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-07-08">Annata 07/08</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 07 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2007 non è in raccolta</dd>
   <dt>Venezia</dt>
   <dd>Weekend fuori città. Il Lido, sorpresa su due ruote</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 07 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2007 non è in raccolta</dd>
   <dt>Vicenza</dt>
   <dd>Weekend fuori città. Vini, carne e ortaggi sulle strade dei Colli Berici <b class="perno">&bull;</b> Weekend fuori città. Fra Hollywood e Canazei</dd>
 </dl>
@@ -469,77 +469,77 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
   <dt>Treviso</dt>
   <dd><em>Nessun articolo</em></dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 08/09 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2008/2009 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 08/09 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2008/2009 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 08/09 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2008/2009 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-09-10">Annata 09/10</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 09/10 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2009/2010 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 09/10 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2009/2010 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 09/10 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2009/2010 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 09/10 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2009/2010 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-10-11">Annata 10/11</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 10/11 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2010/2011 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 10/11 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2010/2011 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 10/11 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2010/2011 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 10/11 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2010/2011 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-11-12">Annata 11/12</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 11/12 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2011/2012 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 11/12 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2011/2012 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 11/12 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2011/2012 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 11/12 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2011/2012 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-12-13">Annata 12/13</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2012/2013 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2012/2013 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2012/2013 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2012/2013 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-13-14">Annata 13/14</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2013/2014 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2013/2014 non è in raccolta</dd>
   <dt>Verona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Verona 2013/2014 non è in raccolta</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2013/2014 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-14-15">Annata 14/15</h3>
 <dl class="articoli">
   <dt>Treviso</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 14/15 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Treviso 2014/2015 non è in raccolta</dd>
   <dt>Venezia</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 14/15 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Venezia 2014/2015 non è in raccolta</dd>
   <dt>Verona</dt>
   <dd>La città che cambia. Arte, cultura e verde pubblico: Verona investe nella riqualificazione</dd>
   <dt>Vicenza</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 14/15 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Vicenza 2014/2015 non è in raccolta</dd>
 </dl>
 
 ## I dati

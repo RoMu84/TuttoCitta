@@ -35,7 +35,7 @@ italiano](https://creativecommons.org/licenses/by/4.0/deed.it), che rimanda al
 Per citare un fascicolo TuttoCittà, per esempio in una bibliografia, bastano il nome come compare in
 copertina, l'editore indicato nel colophon, l'anno e il codice del fascicolo:
 
-> *Milano e dintorni 90*, TuttoCittà, STET S.p.A., 1990 (TC-MID-9091).
+> *Milano e dintorni 1990*, TuttoCittà, STET S.p.A., 1990 (TC-MID-9091).
 
 Il nome, l'editore e il codice di ogni fascicolo sono nel catalogo dei fascicoli, che si scarica dalla
 pagina [Per biblioteche e archivi](biblioteche.md).

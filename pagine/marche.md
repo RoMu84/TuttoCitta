@@ -331,7 +331,7 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
 <h3 id="articoli-06-07">Annata 06/07</h3>
 <dl class="articoli">
   <dt>Ancona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 06 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 2006 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-07-08">Annata 07/08</h3>
 <dl class="articoli">
@@ -351,7 +351,7 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
 <h3 id="articoli-10-11">Annata 10/11</h3>
 <dl class="articoli">
   <dt>Ancona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 10/11 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 2010/2011 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-11-12">Annata 11/12</h3>
 <dl class="articoli">
@@ -361,17 +361,17 @@ Dalla seconda metà degli anni Duemila fino alla cessazione del prodotto editori
 <h3 id="articoli-12-13">Annata 12/13</h3>
 <dl class="articoli">
   <dt>Ancona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 12/13 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 2012/2013 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-13-14">Annata 13/14</h3>
 <dl class="articoli">
   <dt>Ancona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 13/14 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 2013/2014 non è in raccolta</dd>
 </dl>
 <h3 id="articoli-14-15">Annata 14/15</h3>
 <dl class="articoli">
   <dt>Ancona</dt>
-  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 14/15 non è in raccolta</dd>
+  <dd><span class="sospeso">in sospeso</span> il fascicolo Ancona 2014/2015 non è in raccolta</dd>
 </dl>
 
 ## I dati

@@ -11,8 +11,8 @@ lo standard ISAD(G).
 
 | File | Formato | Contenuto | Peso |
 |---|---|---|---|
-| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 586 kB |
-| [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 216 kB |
+| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 589 kB |
+| [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 225 kB |
 | [catalogo-marc.xml](../dati/catalogo-marc.xml) | MARCXML (MARC 21) | un record bibliografico per fascicolo, come materiale cartografico | 3,7 MB |
 | [fascicoli_lungo.csv](../dati/fascicoli_lungo.csv) | CSV, UTF-8 | il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati | 415 kB |
 
@@ -27,7 +27,8 @@ sono riportate.
 | Campo | Contenuto | Esempio | Corrispondenza |
 |---|---|---|---|
 | `codice` | Codice stabile del fascicolo: serie e annata. Non cambia anche se il censimento viene corretto. | TC-MID-9091 | MARC 001, 024 8# |
-| `titolo` | Titolo come compare in copertina. | Milano e dintorni 90 | ISBD area 1; MARC 245 $a |
+| `titolo` | Titolo come compare in copertina. | Milano e dintorni 1990 | ISBD area 1; MARC 245 $a |
+| `edizione` | Dicitura di edizione della copertina, dove c’è: i fascicoli del nuovo layout di inizio anni novanta, da Cuneo 1990 ad Asti 1991, portano «NUOVO! Edizione 1990», «Edizione 90/91» o «Edizione 1991». | Edizione 1990 | ISBD area 2; MARC 250 $a |
 | `serie` | Serie, cioè la linea di fascicoli che continua di anno in anno. | Milano e dintorni | MARC 500 |
 | `collana` | Sempre TuttoCittà. | TuttoCittà | ISBD area 6; MARC 490 $a |
 | `regione` | Regione del fascicolo. | Lombardia | MARC 651 $a |
@@ -54,7 +55,7 @@ sono riportate.
 Il file MARCXML contiene un record per fascicolo, con il tipo di record del materiale cartografico
 (leader 06 = e, 007 e 008 per un atlante a stampa). I record sono a livello minimo (leader 17 = 7) e
 senza punteggiatura ISBD (leader 18 = c): vanno rivisti secondo le regole del catalogo che li accoglie.
-Il codice del fascicolo è nel campo 001 e nel 024; il titolo nel 245, la scala nel 255, editore e data nel
+Il codice del fascicolo è nel campo 001 e nel 024; il titolo nel 245, la dicitura di edizione (dove c'è) nel 250, la scala nel 255, editore e data nel
 264 (secondo indicatore 1), lo stampatore in un secondo 264 (secondo indicatore 3), pagine e formato nel 300, la collana nel 490, la regione nel 651; serie, annata, mese di
 aggiornamento, direttore, dicitura del colophon, copertina e presenza nella raccolta sono note 500. Dove
 la data non è nota il 264 la riporta fra parentesi quadre col punto interrogativo; dove l'editore non è
