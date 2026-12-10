@@ -11,9 +11,9 @@ lo standard ISAD(G).
 
 | File | Formato | Contenuto | Peso |
 |---|---|---|---|
-| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 577 kB |
-| [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 215 kB |
-| [catalogo-marc.xml](../dati/catalogo-marc.xml) | MARCXML (MARC 21) | un record bibliografico per fascicolo, come materiale cartografico | 3,8 MB |
+| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 586 kB |
+| [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 216 kB |
+| [catalogo-marc.xml](../dati/catalogo-marc.xml) | MARCXML (MARC 21) | un record bibliografico per fascicolo, come materiale cartografico | 3,7 MB |
 | [fascicoli_lungo.csv](../dati/fascicoli_lungo.csv) | CSV, UTF-8 | il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati | 415 kB |
 
 I file sono aggiornati al 10 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
@@ -34,7 +34,7 @@ sono riportate.
 | `annata` | Annata editoriale. | 1990/91 | MARC 500 |
 | `anno_copertina` | Anno stampato in copertina, così come compare. | 90 | MARC 264 $c, 008/07-10 |
 | `aggiornamento` | Mese di aggiornamento indicato nel fascicolo, se noto. | gennaio 1990 | MARC 500 |
-| `luogo` | Luogo di pubblicazione: solo quando il colophon lo nomina (Edizioni SEAT - Torino, fino al 1987). | Torino | ISBD area 4; MARC 264 $a |
+| `luogo` | Luogo di pubblicazione: sempre Torino, indicato nel colophon. | Torino | ISBD area 4; MARC 264 $a |
 | `editore` | Editore, in forma normalizzata; «A oppure B» se non è ancora verificato. | STET S.p.A. | ISBD area 4; MARC 264 $b |
 | `dicitura_editore` | L’editore come è scritto nel colophon. | EDITORE STET S.p.A. | MARC 500 |
 | `direttore` | Direttore responsabile indicato nel colophon. | Michele Torre | MARC 500 |
