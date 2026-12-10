@@ -76,12 +76,13 @@ CONTROLLI.md                   rapporto di integrità generato dai dati
 | `denominazione` | titolo in vigore in quella singola annata, quando l'editore lo cambiò |
 | `annata` | annata editoriale per anno di copertina, da `81/82` a `14/15` |
 | `stato` | `pubblicato`, `probabile_non_confermato`, `non_pubblicato` |
-| `anno_copertina` | anno riportato in copertina; vuoto se il fascicolo è accertato ma il dato è ignoto |
+| `anno_copertina` | anno di copertina nella forma indice del censimento, a due cifre («90», «90/91», «99/00»); vuoto se il fascicolo è accertato ma il dato è ignoto |
 | `tipo_copertina` | tipo di copertina, ricavato dall'incrocio fra annata e anno di copertina; dove l'anno non è noto, dal colore della casella e senza anno («Copertina gialla») |
 | `tipo_edizione` | `ordinaria` oppure `straordinaria` per le edizioni commemorative fuori perimetro |
 | `colore_esadecimale` | colore con cui la cella è codificata nel foglio originale |
 | `ambito` | `intero`, `dintorni` o `provincia`: se il fascicolo copriva la provincia intera, i soli dintorni del capoluogo o la sola provincia senza il capoluogo; non dipende dal titolo |
 | `nota` | spiegazione della cella, quando serve — per esempio i fascicoli rilegati dentro le Pagine Gialle |
+| `anno_in_copertina` | l'anno come è stampato in copertina («1990», «90/91», «1999/2000»; «(98)» fra parentesi se desunto); vuoto dove la tabella regionale non lo dice |
 | `codice` | codice stabile del fascicolo (`TC-MID-9091`: serie e annata), vuoto per i fascicoli non pubblicati; la regola è nella pagina «Edizioni» del sito |
 
 ## Convenzioni di lettura

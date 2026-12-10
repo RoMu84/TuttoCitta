@@ -91,7 +91,7 @@ function mostra(){
           ? '<a href="cerca-raccolta.html?f='+x.codice+'" title="La scheda del fascicolo nella raccolta">'+x.codice+'</a>'
           : x.codice)+'</span>';
         return '<tr><td class="cf-r">'+x.regione+'</td><td class="cf-f"><b>'+nome+'</b>'+extra+cod+'</td>'
-          + '<td class="cf-a">'+x.annata+'</td><td class="cf-c">'+(x.anno_copertina||'—')+'</td>'
+          + '<td class="cf-a">'+x.annata+'</td><td class="cf-c">'+(x.anno_in_copertina||x.anno_copertina||'—')+'</td>'
           + '<td class="cf-t">'+(x.tipo_copertina ? quad+x.tipo_copertina : '—')+'</td>'
           + '<td class="cf-s">'+x.stato.replace(/_/g,' ')+'</td></tr>';
       }).join('') + '</tbody>';

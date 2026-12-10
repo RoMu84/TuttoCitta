@@ -11,10 +11,10 @@ lo standard ISAD(G).
 
 | File | Formato | Contenuto | Peso |
 |---|---|---|---|
-| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 589 kB |
+| [catalogo.csv](../dati/catalogo.csv) | CSV, UTF-8, separato da virgole | una riga per fascicolo, coi campi descritti qui sotto | 591 kB |
 | [catalogo.xlsx](../dati/catalogo.xlsx) | Excel | lo stesso catalogo, con il dizionario dei campi in un foglio a parte | 225 kB |
 | [catalogo-marc.xml](../dati/catalogo-marc.xml) | MARCXML (MARC 21) | un record bibliografico per fascicolo, come materiale cartografico | 3,7 MB |
-| [fascicoli_lungo.csv](../dati/fascicoli_lungo.csv) | CSV, UTF-8 | il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati | 415 kB |
+| [fascicoli_lungo.csv](../dati/fascicoli_lungo.csv) | CSV, UTF-8 | il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati | 425 kB |
 
 I file sono aggiornati al 10 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
 non cambiano, e i codici dei fascicoli nemmeno.
@@ -33,7 +33,7 @@ sono riportate.
 | `collana` | Sempre TuttoCittà. | TuttoCittà | ISBD area 6; MARC 490 $a |
 | `regione` | Regione del fascicolo. | Lombardia | MARC 651 $a |
 | `annata` | Annata editoriale. | 1990/91 | MARC 500 |
-| `anno_copertina` | Anno stampato in copertina, così come compare. | 90 | MARC 264 $c, 008/07-10 |
+| `anno_copertina` | Anno come è stampato in copertina («1990», «90/91», «1999/2000»); fra parentesi, «(98)», quando non è stampato ed è desunto, come nelle copertine riformate del 1997–1998. | 1990 | MARC 264 $c, 008/07-10 |
 | `aggiornamento` | Mese di aggiornamento indicato nel fascicolo, se noto. | gennaio 1990 | MARC 500 |
 | `luogo` | Luogo di pubblicazione: sempre Torino, indicato nel colophon. | Torino | ISBD area 4; MARC 264 $a |
 | `editore` | Editore, in forma normalizzata; «A oppure B» se non è ancora verificato. | STET S.p.A. | ISBD area 4; MARC 264 $b |
