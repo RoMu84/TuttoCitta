@@ -66,201 +66,50 @@
 <p>Questa pagina raccoglie i dati del censimento in formati pronti per essere caricati nei sistemi di
 biblioteche e archivi. Il catalogo descrive tutti i <strong>2.011 fascicoli</strong> TuttoCittà accertati o
 probabili, dal 1981 al 2014, ciascuno con un <a href="edizioni.html#i-codici-dei-fascicoli">codice stabile</a>; per i
-1.338 fascicoli presenti nella raccolta riporta anche pagine, formato e il collegamento alla loro
+1.339 fascicoli presenti nella raccolta riporta anche pagine, formato e il collegamento alla loro
 scheda. La raccolta nel suo insieme è descritta nella <a href="scheda-raccolta.html">scheda archivistica</a>, secondo
 lo standard ISAD(G).</p>
 <h2 id="i-file">I file</h2>
-<table>
-<thead>
-<tr>
-<th>File</th>
-<th>Formato</th>
-<th>Contenuto</th>
-<th>Peso</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="../dati/catalogo.csv">catalogo.csv</a></td>
-<td>CSV, UTF-8, separato da virgole</td>
-<td>una riga per fascicolo, coi campi descritti qui sotto</td>
-<td>591 kB</td>
-</tr>
-<tr>
-<td><a href="../dati/catalogo.xlsx">catalogo.xlsx</a></td>
-<td>Excel</td>
-<td>lo stesso catalogo, con il dizionario dei campi in un foglio a parte</td>
-<td>225 kB</td>
-</tr>
-<tr>
-<td><a href="../dati/catalogo-marc.xml">catalogo-marc.xml</a></td>
-<td>MARCXML (MARC 21)</td>
-<td>un record bibliografico per fascicolo, come materiale cartografico</td>
-<td>3,7 MB</td>
-</tr>
-<tr>
-<td><a href="../dati/fascicoli_lungo.csv">fascicoli_lungo.csv</a></td>
-<td>CSV, UTF-8</td>
-<td>il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati</td>
-<td>425 kB</td>
-</tr>
-</tbody>
-</table>
-<p>I file sono aggiornati al 10 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
+<div class="scorri"><table class="schede-tel biblio-file">
+<thead><tr><th>File</th><th>Formato</th><th>Contenuto</th><th>Peso</th></tr></thead><tbody>
+<tr><td class="tit"><a href="../dati/catalogo.csv">catalogo.csv</a></td><td data-t="Formato">CSV, UTF-8, separato da virgole</td><td class="riga">una riga per fascicolo, coi campi descritti qui sotto</td><td class="ann">591 kB</td></tr>
+<tr><td class="tit"><a href="../dati/catalogo.xlsx">catalogo.xlsx</a></td><td data-t="Formato">Excel</td><td class="riga">lo stesso catalogo, con il dizionario dei campi in un foglio a parte</td><td class="ann">225 kB</td></tr>
+<tr><td class="tit"><a href="../dati/catalogo-marc.xml">catalogo-marc.xml</a></td><td data-t="Formato">MARCXML (MARC 21)</td><td class="riga">un record bibliografico per fascicolo, come materiale cartografico</td><td class="ann">3,7 MB</td></tr>
+<tr><td class="tit"><a href="../dati/fascicoli_lungo.csv">fascicoli_lungo.csv</a></td><td data-t="Formato">CSV, UTF-8</td><td class="riga">il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati</td><td class="ann">425 kB</td></tr>
+</tbody></table></div>
+
+<p>I file sono aggiornati all'11 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
 non cambiano, e i codici dei fascicoli nemmeno.</p>
 <h2 id="il-dizionario-dei-campi">Il dizionario dei campi</h2>
 <p>Le colonne del catalogo, nell'ordine, con la corrispondenza nelle aree ISBD e nei campi MARC 21 in cui
 sono riportate.</p>
-<table>
-<thead>
-<tr>
-<th>Campo</th>
-<th>Contenuto</th>
-<th>Esempio</th>
-<th>Corrispondenza</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>codice</code></td>
-<td>Codice stabile del fascicolo: serie e annata. Non cambia anche se il censimento viene corretto.</td>
-<td>TC-MID-9091</td>
-<td>MARC 001, 024 8#</td>
-</tr>
-<tr>
-<td><code>titolo</code></td>
-<td>Titolo come compare in copertina.</td>
-<td>Milano e dintorni 1990</td>
-<td>ISBD area 1; MARC 245 $a</td>
-</tr>
-<tr>
-<td><code>edizione</code></td>
-<td>Dicitura di edizione della copertina, dove c’è: i fascicoli del nuovo layout di inizio anni novanta, da Cuneo 1990 ad Asti 1991, portano «NUOVO! Edizione 1990», «Edizione 90/91» o «Edizione 1991».</td>
-<td>Edizione 1990</td>
-<td>ISBD area 2; MARC 250 $a</td>
-</tr>
-<tr>
-<td><code>serie</code></td>
-<td>Serie, cioè la linea di fascicoli che continua di anno in anno.</td>
-<td>Milano e dintorni</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>collana</code></td>
-<td>Sempre TuttoCittà.</td>
-<td>TuttoCittà</td>
-<td>ISBD area 6; MARC 490 $a</td>
-</tr>
-<tr>
-<td><code>regione</code></td>
-<td>Regione del fascicolo.</td>
-<td>Lombardia</td>
-<td>MARC 651 $a</td>
-</tr>
-<tr>
-<td><code>annata</code></td>
-<td>Annata editoriale.</td>
-<td>1990/91</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>anno_copertina</code></td>
-<td>Anno come è stampato in copertina («1990», «90/91», «1999/2000»); fra parentesi, «(98)», quando non è stampato ed è desunto, come nelle copertine riformate del 1997–1998.</td>
-<td>1990</td>
-<td>MARC 264 $c, 008/07-10</td>
-</tr>
-<tr>
-<td><code>aggiornamento</code></td>
-<td>Mese di aggiornamento indicato nel fascicolo, se noto.</td>
-<td>gennaio 1990</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>luogo</code></td>
-<td>Luogo di pubblicazione: sempre Torino, indicato nel colophon.</td>
-<td>Torino</td>
-<td>ISBD area 4; MARC 264 $a</td>
-</tr>
-<tr>
-<td><code>editore</code></td>
-<td>Editore, in forma normalizzata; «A oppure B» se non è ancora verificato.</td>
-<td>STET S.p.A.</td>
-<td>ISBD area 4; MARC 264 $b</td>
-</tr>
-<tr>
-<td><code>dicitura_editore</code></td>
-<td>L’editore come è scritto nel colophon.</td>
-<td>EDITORE STET S.p.A.</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>direttore</code></td>
-<td>Direttore responsabile indicato nel colophon.</td>
-<td>Michele Torre</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>stampatore</code></td>
-<td>Lo stampatore come è scritto nel colophon: sempre la ILTE di Moncalieri, dal 2013 col nome Rotosud.</td>
-<td>Stampa ILTE - Moncalieri (Torino)</td>
-<td>ISBD area 4; MARC 264 #3</td>
-</tr>
-<tr>
-<td><code>scala</code></td>
-<td>Sempre «Scale varie»: la scala non è indicata e cambia da tavola a tavola.</td>
-<td>Scale varie</td>
-<td>ISBD area 3; MARC 255 $a</td>
-</tr>
-<tr>
-<td><code>pagine</code></td>
-<td>Numero delle pagine, per i fascicoli in raccolta.</td>
-<td>160</td>
-<td>ISBD area 5; MARC 300 $a</td>
-</tr>
-<tr>
-<td><code>dimensioni</code></td>
-<td>Formato, per i fascicoli in raccolta.</td>
-<td>246 x 280 mm</td>
-<td>ISBD area 5; MARC 300 $c</td>
-</tr>
-<tr>
-<td><code>copertina</code></td>
-<td>Spessore della copertina: grossa o sottile.</td>
-<td>grossa</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>layout</code></td>
-<td>Impostazione grafica del fascicolo, secondo la classificazione del censimento.</td>
-<td>TuttoCittà '90 classico iniziale</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>esistenza</code></td>
-<td>«accertato» se la pubblicazione è documentata, «probabile» se è dedotta.</td>
-<td>accertato</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>in_raccolta</code></td>
-<td>«sì» se un esemplare è nella Raccolta TuttoCittà R. Mura.</td>
-<td>sì</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>da_verificare</code></td>
-<td>Campi il cui valore attende la verifica sul colophon.</td>
-<td>direttore</td>
-<td>MARC 500</td>
-</tr>
-<tr>
-<td><code>scheda</code></td>
-<td>Indirizzo della scheda del fascicolo sul sito, per i fascicoli in raccolta.</td>
-<td>indirizzo della scheda</td>
-<td>MARC 856 $u</td>
-</tr>
-</tbody>
-</table>
+<div class="scorri"><table class="schede-tel dizionario">
+<thead><tr><th>Campo</th><th>Contenuto</th><th>Esempio</th><th>Corrispondenza</th></tr></thead><tbody>
+<tr><td class="tit"><code>codice</code></td><td class="riga">Codice stabile del fascicolo: serie e annata. Non cambia anche se il censimento viene corretto.</td><td data-t="Esempio">TC-MID-9091</td><td data-t="Corrispondenza">MARC 001, 024 8#</td></tr>
+<tr><td class="tit"><code>titolo</code></td><td class="riga">Titolo come compare in copertina.</td><td data-t="Esempio">Milano e dintorni 1990</td><td data-t="Corrispondenza">ISBD area 1; MARC 245 $a</td></tr>
+<tr><td class="tit"><code>edizione</code></td><td class="riga">Dicitura di edizione della copertina, dove c’è: i fascicoli del nuovo layout di inizio anni novanta, da Cuneo 1990 ad Asti 1991, portano «NUOVO! Edizione 1990», «Edizione 90/91» o «Edizione 1991».</td><td data-t="Esempio">Edizione 1990</td><td data-t="Corrispondenza">ISBD area 2; MARC 250 $a</td></tr>
+<tr><td class="tit"><code>serie</code></td><td class="riga">Serie, cioè la linea di fascicoli che continua di anno in anno.</td><td data-t="Esempio">Milano e dintorni</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>collana</code></td><td class="riga">Sempre TuttoCittà.</td><td data-t="Esempio">TuttoCittà</td><td data-t="Corrispondenza">ISBD area 6; MARC 490 $a</td></tr>
+<tr><td class="tit"><code>regione</code></td><td class="riga">Regione del fascicolo.</td><td data-t="Esempio">Lombardia</td><td data-t="Corrispondenza">MARC 651 $a</td></tr>
+<tr><td class="tit"><code>annata</code></td><td class="riga">Annata editoriale.</td><td data-t="Esempio">1990/91</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>anno_copertina</code></td><td class="riga">Anno come è stampato in copertina («1990», «90/91», «1999/2000»); fra parentesi, «(98)», quando non è stampato ed è desunto, come nelle copertine riformate del 1997–1998.</td><td data-t="Esempio">1990</td><td data-t="Corrispondenza">MARC 264 $c, 008/07-10</td></tr>
+<tr><td class="tit"><code>aggiornamento</code></td><td class="riga">Mese di aggiornamento indicato nel fascicolo, se noto.</td><td data-t="Esempio">gennaio 1990</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>luogo</code></td><td class="riga">Luogo di pubblicazione: sempre Torino, indicato nel colophon.</td><td data-t="Esempio">Torino</td><td data-t="Corrispondenza">ISBD area 4; MARC 264 $a</td></tr>
+<tr><td class="tit"><code>editore</code></td><td class="riga">Editore, in forma normalizzata; «A oppure B» se non è ancora verificato.</td><td data-t="Esempio">STET S.p.A.</td><td data-t="Corrispondenza">ISBD area 4; MARC 264 $b</td></tr>
+<tr><td class="tit"><code>dicitura_editore</code></td><td class="riga">L’editore come è scritto nel colophon.</td><td data-t="Esempio">EDITORE STET S.p.A.</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>direttore</code></td><td class="riga">Direttore responsabile indicato nel colophon.</td><td data-t="Esempio">Michele Torre</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>stampatore</code></td><td class="riga">Lo stampatore come è scritto nel colophon: sempre la ILTE di Moncalieri, dal 2013 col nome Rotosud.</td><td data-t="Esempio">Stampa ILTE - Moncalieri (Torino)</td><td data-t="Corrispondenza">ISBD area 4; MARC 264 #3</td></tr>
+<tr><td class="tit"><code>scala</code></td><td class="riga">Sempre «Scale varie»: la scala non è indicata e cambia da tavola a tavola.</td><td data-t="Esempio">Scale varie</td><td data-t="Corrispondenza">ISBD area 3; MARC 255 $a</td></tr>
+<tr><td class="tit"><code>pagine</code></td><td class="riga">Numero delle pagine, per i fascicoli in raccolta.</td><td data-t="Esempio">160</td><td data-t="Corrispondenza">ISBD area 5; MARC 300 $a</td></tr>
+<tr><td class="tit"><code>dimensioni</code></td><td class="riga">Formato, per i fascicoli in raccolta.</td><td data-t="Esempio">246 x 280 mm</td><td data-t="Corrispondenza">ISBD area 5; MARC 300 $c</td></tr>
+<tr><td class="tit"><code>copertina</code></td><td class="riga">Spessore della copertina: grossa o sottile.</td><td data-t="Esempio">grossa</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>layout</code></td><td class="riga">Impostazione grafica del fascicolo, secondo la classificazione del censimento.</td><td data-t="Esempio">TuttoCittà &#x27;90 classico iniziale</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>esistenza</code></td><td class="riga">«accertato» se la pubblicazione è documentata, «probabile» se è dedotta.</td><td data-t="Esempio">accertato</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>in_raccolta</code></td><td class="riga">«sì» se un esemplare è nella Raccolta TuttoCittà R. Mura.</td><td data-t="Esempio">sì</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>da_verificare</code></td><td class="riga">Campi il cui valore attende la verifica sul colophon.</td><td data-t="Esempio">direttore</td><td data-t="Corrispondenza">MARC 500</td></tr>
+<tr><td class="tit"><code>scheda</code></td><td class="riga">Indirizzo della scheda del fascicolo sul sito, per i fascicoli in raccolta.</td><td data-t="Esempio">indirizzo della scheda</td><td data-t="Corrispondenza">MARC 856 $u</td></tr>
+</tbody></table></div>
+
 <h2 id="i-record-marc-21">I record MARC 21</h2>
 <p>Il file MARCXML contiene un record per fascicolo, con il tipo di record del materiale cartografico
 (leader 06 = e, 007 e 008 per un atlante a stampa). I record sono a livello minimo (leader 17 = 7) e
@@ -346,6 +195,63 @@ Segnalazioni sul <a href="https://github.com/romu84/TuttoCitta">repository</a> �
     stato(aperta, false);
     var b = aperta.querySelector('.apri');   /* il fuoco torna dove si era */
     if (b) b.focus();
+  });
+})();
+
+/* Trascinare col mouse le tabelle più larghe della pagina. Un clic senza movimento
+   resta un clic, quindi i collegamenti nelle celle funzionano come prima; il tocco
+   non è toccato, perché col dito lo scorrimento laterale c'è già. */
+(function(){
+  if (!window.PointerEvent) return;
+  var SOGLIA = 5;   /* pixel di movimento prima che una pressione diventi trascinamento */
+  var scatole = Array.prototype.slice.call(document.querySelectorAll('.scorri'));
+  function misura(s){ s.classList.toggle('trascinabile', s.scrollWidth > s.clientWidth + 1); }
+  function misuraTutte(){ scatole.forEach(misura); }
+  misuraTutte();
+  window.addEventListener('resize', misuraTutte);
+  window.addEventListener('load', misuraTutte);   /* le copertine cambiano la larghezza */
+
+  scatole.forEach(function(s){
+    var x0 = 0, sx0 = 0, premuto = false, trascinato = false, id = null;
+    /* la tabella della ricerca si riempie dopo il caricamento: si rimisura al passaggio */
+    s.addEventListener('mouseenter', function(){ misura(s); });
+    s.addEventListener('pointerdown', function(e){
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      misura(s);
+      if (!s.classList.contains('trascinabile')) return;
+      premuto = true; trascinato = false; id = e.pointerId;
+      x0 = e.clientX; sx0 = s.scrollLeft;
+    });
+    s.addEventListener('pointermove', function(e){
+      if (!premuto || e.pointerId !== id) return;
+      var dx = e.clientX - x0;
+      if (!trascinato) {
+        if (Math.abs(dx) < SOGLIA) return;
+        trascinato = true;
+        s.classList.add('trascinando');
+        if (window.getSelection) window.getSelection().removeAllRanges();
+        try { s.setPointerCapture(id); } catch (err) {}
+      }
+      s.scrollLeft = sx0 - dx;
+      e.preventDefault();
+    });
+    function fine(e){
+      if (!premuto || e.pointerId !== id) return;
+      premuto = false;
+      s.classList.remove('trascinando');
+      try { s.releasePointerCapture(id); } catch (err) {}
+      if (!trascinato) return;
+      /* il rilascio dopo un trascinamento non deve aprire il collegamento sotto il mouse */
+      function blocca(ev){ ev.preventDefault(); ev.stopPropagation(); }
+      s.addEventListener('click', blocca, true);
+      setTimeout(function(){ s.removeEventListener('click', blocca, true); }, 0);
+    }
+    s.addEventListener('pointerup', fine);
+    s.addEventListener('pointercancel', fine);
+    /* le immagini delle copertine, altrimenti, si trascinerebbero via come file */
+    s.addEventListener('dragstart', function(e){
+      if (s.classList.contains('trascinabile')) e.preventDefault();
+    });
   });
 })();
 </script>

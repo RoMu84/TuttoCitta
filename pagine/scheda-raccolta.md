@@ -23,7 +23,7 @@ bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche 
 <dd markdown="1">Raccolta (collezione).</dd>
 
 <dt><span class="isad-n">3.1.5</span> Consistenza e supporto</dt>
-<dd markdown="1">1.338 fascicoli a stampa su 1.991 di cui è accertata la pubblicazione, distribuiti in 20 regioni. Supporto cartaceo; formati: 246 x 280 mm (970), 226 x 274 mm (297), 140 x 212 mm (71).</dd>
+<dd markdown="1">1.339 fascicoli a stampa su 1.991 di cui è accertata la pubblicazione, distribuiti in 20 regioni. Supporto cartaceo; formati: 246 x 280 mm (971), 226 x 274 mm (297), 140 x 212 mm (71).</dd>
 
 </dl>
 
@@ -37,7 +37,7 @@ bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche 
 <dd markdown="1">I fascicoli TuttoCittà sono gli stradari annuali distribuiti dalla SEAT insieme alle Pagine Gialle, provincia per provincia, dal 1981 al 2014. Le loro vicende editoriali sono ricostruite nel resto di questo sito.</dd>
 
 <dt><span class="isad-n">3.2.3</span> Storia archivistica</dt>
-<dd markdown="1">Il primo fascicolo, Roma 87, entra in raccolta nel 1993; seguono, fra le annate 1993/94 e 1994/95, circa 90–95 fascicoli, raccolti per passione infantile e senza un inventario. La raccolta diventa sistematica nell'agosto 2020, con l'arrivo di un lotto di circa 150 fascicoli che si aggiungono a quelli già posseduti; la ricerca attiva comincia alla fine di gennaio 2021. A marzo 2021 la raccolta conta 254 fascicoli, oggi 1.338. La crescita anno per anno è nella pagina della [raccolta](raccolta.md#la-crescita-della-raccolta).</dd>
+<dd markdown="1">Il primo fascicolo, Roma 87, entra in raccolta nel 1993; seguono, fra le annate 1993/94 e 1994/95, circa 90–95 fascicoli, raccolti per passione infantile e senza un inventario. La raccolta diventa sistematica nell'agosto 2020, con l'arrivo di un lotto di circa 150 fascicoli che si aggiungono a quelli già posseduti; la ricerca attiva comincia alla fine di gennaio 2021. A marzo 2021 la raccolta conta 254 fascicoli, oggi 1.339. La crescita anno per anno è nella pagina della [raccolta](raccolta.md#la-crescita-della-raccolta).</dd>
 
 <dt><span class="isad-n">3.2.4</span> Modalità di acquisizione</dt>
 <dd markdown="1">Acquisti e doni, quasi esclusivamente online.</dd>
@@ -111,6 +111,6 @@ bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche 
 <dd markdown="1">ISAD(G): General International Standard Archival Description, 2ª edizione, International Council on Archives, 2000.</dd>
 
 <dt><span class="isad-n">3.7.3</span> Data della descrizione</dt>
-<dd markdown="1">9 dicembre 2026; consistenza aggiornata al 10 dicembre 2026.</dd>
+<dd markdown="1">9 dicembre 2026; consistenza aggiornata all'11 dicembre 2026.</dd>
 
 </dl>

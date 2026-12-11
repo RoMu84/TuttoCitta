@@ -1,6 +1,6 @@
 # Fascicoli ricercati
 
-Questa pagina elenca i **653 fascicoli** che il censimento dà per pubblicati ma che non sono
+Questa pagina elenca i **652 fascicoli** che il censimento dà per pubblicati ma che non sono
 ancora in raccolta, divisi per regione e per raggruppamento provinciale, e i 20 fascicoli la cui
 pubblicazione è probabile ma non confermata, segnati da un punto interrogativo. Per ciascuno sono indicati
 l'annata, il nome come compare in copertina e, nel quadratino, il colore della copertina, come nella
@@ -147,13 +147,13 @@ Mancano 82 dei 249 fascicoli accertati, più 1 probabile · [pagina della raccol
 
 ## Friuli - Venezia Giulia {#friuli-venezia-giulia}
 
-Mancano 23 dei 78 fascicoli accertati · [pagina della raccolta](friuli-venezia-giulia.md) · [tabella della raccolta](tabella-raccolta.md#friuli-venezia-giulia)
+Mancano 22 dei 78 fascicoli accertati · [pagina della raccolta](friuli-venezia-giulia.md) · [tabella della raccolta](tabella-raccolta.md#friuli-venezia-giulia)
 
 <div class="ricercati">
 <div class="provincia-ricercata"><p class="linea-ricercata">Gorizia - Trieste</p>
 <ul class="ricercati"><li><span class="pastiglia" style="background:#F6B26B"></span><b>06/07:</b> Gorizia - Trieste 2006</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>07/08:</b> Gorizia - Trieste 2007</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>12/13:</b> Gorizia - Trieste 2012/2013</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>13/14:</b> Gorizia - Trieste 2013/2014</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Pordenone</p>
-<ul class="ricercati"><li><span class="pastiglia" style="background:#DDD9C3"></span><b>92/93:</b> Pordenone 92</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>94/95:</b> Pordenone 94</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>96/97:</b> Pordenone 96</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>97/98:</b> Pordenone 97</li></ul></div>
+<ul class="ricercati"><li><span class="pastiglia" style="background:#C4BC96"></span><b>94/95:</b> Pordenone 94</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>96/97:</b> Pordenone 96</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>97/98:</b> Pordenone 97</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Udine</p>
 <ul class="ricercati"><li><span class="pastiglia" style="background:#C4BC96"></span><b>96/97:</b> Udine 96</li><li><span class="pastiglia" style="background:#FFD966"></span><b>00/01:</b> Udine 2000/2001</li><li><span class="pastiglia" style="background:#FFD966"></span><b>01/02:</b> Udine 2001/2002</li><li><span class="pastiglia" style="background:#FFD966"></span><b>02/03:</b> Udine 2002/2003</li><li><span class="pastiglia" style="background:#FFD966"></span><b>03/04:</b> Udine 2003/2004</li><li><span class="pastiglia" style="background:#FFD966"></span><b>04/05:</b> Udine 2004/2005</li><li><span class="pastiglia" style="background:#E69138"></span><b>05/06:</b> Udine 2005</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>06/07:</b> Udine 2006</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>07/08:</b> Udine 2007</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>09/10:</b> Udine 2009/2010</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>11/12:</b> Udine 2011/2012</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>12/13:</b> Udine 2012/2013</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>13/14:</b> Udine 2013/2014</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>14/15:</b> Udine 2014/2015</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Trieste</p>
