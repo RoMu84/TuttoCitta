@@ -23,6 +23,12 @@ dell'annata 2009/2010, quando si passa a 140 × 212 mm. Questo secondo passaggio
 dimensioni: il rimpicciolimento del fascicolo avviene insieme al cambio del colore di sfondo della
 cartografia, che dal grigio cromatico passa al rosa.
 
+**Il sottotitolo.** Le copertine della serie classica degli anni ottanta, da Milano 81 ad Asti 90, portano
+sotto «TuttoCittà» e l'anno il sottotitolo «Una guida utile e completa della tua città»; non lo portano i
+45 fascicoli della serie edifici. I fascicoli bilingui hanno anche titolo e sottotitolo nella seconda
+lingua, descritti nelle pagine del [Trentino-Alto Adige](trentino-alto-adige.md) e della
+[Valle d'Aosta](valle-daosta.md).
+
 ## Annata 1981/1982
 
 <div class="galleria">
