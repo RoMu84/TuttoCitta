@@ -82,9 +82,9 @@ stradario SEAT a colori, con i comuni indicati nelle note.
 
 <div class="scorri"><table class="collegata schede-tel">
 <thead><tr><th>Anno</th><th>Titolo</th><th>Numero</th><th>Prezzo</th><th>Aggiornamento</th><th>Pagine</th><th>Comuni cartografati</th></tr></thead><tbody>
-<tr><td class="ann">1979/1980</td><td class="tit">Stradario di Roma</td><td data-t="Numero">Anno 2 / n. 1</td><td data-t="Prezzo">Lire 2000</td><td data-t="Aggiornamento">Ottobre 1979</td><td data-t="Pagine">190</td><td data-t="Comuni cartografati">Roma</td></tr>
-<tr><td class="ann">1980</td><td class="tit">Stradario di Catanzaro - Cosenza - Reggio Calabria</td><td data-t="Numero">Anno 2 / n. 23</td><td data-t="Prezzo">Lire 1000</td><td data-t="Aggiornamento">Gennaio 1980</td><td data-t="Pagine">32</td><td data-t="Comuni cartografati">Catanzaro, Crotone, Lamezia Terme - Nicastro, Vibo Valentia, Cosenza, Rossano Calabro, Reggio Calabria</td></tr>
-<tr><td class="ann">1980/1981</td><td class="tit">Stradario di Arezzo - Siena</td><td data-t="Numero">Anno 2 / n. 38</td><td data-t="Prezzo">Lire 800</td><td data-t="Aggiornamento">Aprile 1980</td><td data-t="Pagine">16</td><td data-t="Comuni cartografati">Arezzo, Siena, Poggibonsi</td></tr>
+<tr><td class="ann">1979/1980</td><td class="tit">Stradario di Roma</td><td class="nw" data-t="Numero">Anno 2 / n. 1</td><td class="nw" data-t="Prezzo">Lire 2000</td><td data-t="Aggiornamento">Ottobre 1979</td><td data-t="Pagine">190</td><td data-t="Comuni cartografati">Roma</td></tr>
+<tr><td class="ann">1980</td><td class="tit">Stradario di Catanzaro - Cosenza - Reggio Calabria</td><td class="nw" data-t="Numero">Anno 2 / n. 23</td><td class="nw" data-t="Prezzo">Lire 1000</td><td data-t="Aggiornamento">Gennaio 1980</td><td data-t="Pagine">32</td><td data-t="Comuni cartografati">Catanzaro, Crotone, Lamezia Terme - Nicastro, Vibo Valentia, Cosenza, Rossano Calabro, Reggio Calabria</td></tr>
+<tr><td class="ann">1980/1981</td><td class="tit">Stradario di Arezzo - Siena</td><td class="nw" data-t="Numero">Anno 2 / n. 38</td><td class="nw" data-t="Prezzo">Lire 800</td><td data-t="Aggiornamento">Aprile 1980</td><td data-t="Pagine">16</td><td data-t="Comuni cartografati">Arezzo, Siena, Poggibonsi</td></tr>
 </tbody></table></div>
 
 ## Altre pubblicazioni e opuscoli

@@ -334,6 +334,7 @@ table.collegata tr:not(.nota) > td:first-child { white-space:nowrap; }
    insieme alla sua nota (Roberto, 11 dicembre 2026). */
 table.collegata tr.nota td { padding-top:0; color:var(--tenue); font-size:12.5px; font-style:italic; }
 table.collegata tr:has(+ tr.nota) td:not([rowspan]) { border-bottom:none; }
+table.collegata td.nw { white-space:nowrap; }
 /* Sul telefono le tabelle .schede-tel (documentazione collegata, Per biblioteche e archivi) diventano
    una scheda per riga, come cerca-fascicoli: in cima il titolo, con l'annata (o il peso del file) a
    destra; sotto, un campo per riga con la sua etichetta (data-t) in una colonna a sinistra; i campi
