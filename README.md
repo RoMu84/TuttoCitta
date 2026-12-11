@@ -39,6 +39,7 @@ dati/
   catalogo.csv                 catalogo per biblioteche: codice stabile, titolo, editore, direttore, formato
   catalogo.xlsx                lo stesso catalogo in Excel, col dizionario dei campi
   catalogo-marc.xml            lo stesso catalogo in MARCXML (MARC 21), un record per fascicolo
+  documentazione_collegata.csv elenchi telefonici, Pagine Gialle, stradari SEAT e opuscoli conservati con la raccolta
   <regione>_fascicoli.csv      censimento di dettaglio: un fascicolo per riga
   <regione>_cartografia.csv    censimento di dettaglio: una città cartografata per riga
   <regione>_articoli.csv       censimento di dettaglio: un titolo della rubrica per riga

@@ -91,7 +91,7 @@ bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche 
 <dd markdown="1">Le fotografie delle copertine pubblicate in questo sito, tratte tutte dagli esemplari della raccolta.</dd>
 
 <dt><span class="isad-n">3.5.3</span> Unità di descrizione collegate</dt>
-<dd markdown="1">Presso lo stesso raccoglitore: alcuni stradari SEAT; elenchi delle edizioni delle Pagine Gialle Casa di alcune annate, usati anche per stabilire il numero dei fascicoli pubblicati nel 1998; oltre quaranta volumi delle Pagine Gialle (Casa e Lavoro) ed elenchi telefonici, per lo più della Sardegna, dal 1980 al 2008, con lacune, non ricercati attivamente.</dd>
+<dd markdown="1">Presso lo stesso raccoglitore, descritti nella pagina [Documentazione collegata](documentazione-collegata.md): 26 elenchi telefonici, per lo più della Sardegna (1983–2001); 16 volumi delle Pagine Gialle (1980–2008); 3 stradari SEAT (1979–1980); 9 opuscoli e supplementi all'elenco telefonico. Inoltre gli elenchi delle edizioni delle Pagine Gialle Casa di alcune annate, usati anche per stabilire il numero dei fascicoli pubblicati nel 1998. Materiale non ricercato attivamente, entrato per lo più con lotti di fascicoli.</dd>
 
 <dt><span class="isad-n">3.5.4</span> Nota sulle pubblicazioni</dt>
 <dd markdown="1">Mura, Roberto (2026). *TuttoCittà: ricostruzione della storia editoriale (1981-2014)*. Zenodo. DOI: [10.5281/zenodo.21820762](https://doi.org/10.5281/zenodo.21820762)</dd>

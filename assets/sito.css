@@ -325,6 +325,13 @@ table.matrice td.nome { font-size:11.5px; text-align:left; white-space:normal; l
 table.matrice thead tr, table.matrice tbody tr { height:36px; }
 table.matrice th, table.matrice td { vertical-align:middle; }
 .scorri { overflow-x:auto; }
+/* documentazione collegata (11 dicembre 2026): tabelle compatte, le note in una riga sotto */
+table.collegata { font-size:13.5px; border-collapse:collapse; min-width:100%; margin:6px 0 18px; }
+table.collegata th, table.collegata td { padding:5px 8px; border-bottom:1px solid var(--bordo, #d8e2ec); text-align:left; vertical-align:top; }
+table.collegata th { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:12.5px; font-weight:600; white-space:nowrap; }
+table.collegata td:first-child { white-space:nowrap; }
+table.collegata tr.nota td { border-bottom-style:dotted; padding-top:0; color:var(--tenue); font-size:12.5px; font-style:italic; }
+table.collegata tr:has(+ tr.nota) td { border-bottom:none; }
 /* Le tabelle larghe si trascinano anche col mouse: il cursore lo annuncia solo
    quando c'è davvero qualcosa da scorrere, e durante il trascinamento il testo non
    si seleziona. */
