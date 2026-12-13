@@ -111,6 +111,6 @@ bibliografica, si scarica in CSV, Excel e MARC 21 dalla pagina [Per biblioteche 
 <dd markdown="1">ISAD(G): General International Standard Archival Description, 2ª edizione, International Council on Archives, 2000.</dd>
 
 <dt><span class="isad-n">3.7.3</span> Data della descrizione</dt>
-<dd markdown="1">9 dicembre 2026; consistenza aggiornata all'11 dicembre 2026.</dd>
+<dd markdown="1">9 dicembre 2026; consistenza aggiornata al 13 dicembre 2026.</dd>
 
 </dl>

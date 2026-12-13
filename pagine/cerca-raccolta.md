@@ -152,12 +152,18 @@ uscito.
     if (D.slug === 'lazio' && /^Roma( |$)/.test(f.l))
       h += '<p class="cr-nota">Per Roma città c\'è anche lo <a href="roma.html">Speciale Roma</a>, con la '
         + 'cartografia annata per annata.</p>';
+    // Dati editoriali: stesso riquadro dei dati generali, a tutta larghezza, sotto comuni e articoli.
+    // Luogo accanto all'editore, come nell'indicazione di pubblicazione (13 dicembre 2026).
+    var ed = (f.e !== undefined && D.E) ? D.E[f.e] : null;
+    var fine = ed ? '<h4>Dati editoriali</h4><div class="cr-dati cr-editoriali"><dl>'
+      + voce('Editore', ed[0]) + voce('Luogo', ed[1]) + voce('Direttore', ed[2])
+      + voce('Stampatore', ed[3]) + voce('Scala', ed[4]) + '</dl></div>' : '';
     (f.art || []).forEach(function(r){
       h += '<h4>Articoli <b class="perno">&bull;</b> Rubrica ' + (/^Provincia di /.test(r[0]) ? 'della ' : 'di ')
         + esc(r[0]) + '</h4>'
         + '<div class="cr-riquadro"><ul class="punti">' + r[1].map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
     });
-    return h + '</div>';
+    return h + fine + '</div>';
   }
   function sceltaAnnata(){
     E.innerHTML = '';
