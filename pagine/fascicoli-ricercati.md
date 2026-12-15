@@ -1,6 +1,6 @@
 # Fascicoli ricercati
 
-Questa pagina elenca i **652 fascicoli** che il censimento dà per pubblicati ma che non sono
+Questa pagina elenca i **649 fascicoli** che il censimento dà per pubblicati ma che non sono
 ancora in raccolta, divisi per regione e per raggruppamento provinciale, e i 20 fascicoli la cui
 pubblicazione è probabile ma non confermata, segnati da un punto interrogativo. Per ciascuno sono indicati
 l'annata, il nome come compare in copertina e, nel quadratino, il colore della copertina, come nella
@@ -274,13 +274,13 @@ Mancano 33 dei 146 fascicoli accertati, più 6 probabili · [pagina della raccol
 
 ## Puglia {#puglia}
 
-Mancano 47 dei 110 fascicoli accertati · [pagina della raccolta](puglia.md) · [tabella della raccolta](tabella-raccolta.md#puglia)
+Mancano 44 dei 110 fascicoli accertati · [pagina della raccolta](puglia.md) · [tabella della raccolta](tabella-raccolta.md#puglia)
 
 <div class="ricercati">
 <div class="provincia-ricercata"><p class="linea-ricercata">Bari (Bari - Barletta Andria Trani dal 2009/2010)</p>
 <ul class="ricercati"><li><span class="pastiglia" style="background:#999999"></span><b>98/99:</b> Bari (99)</li><li><span class="pastiglia" style="background:#FFD966"></span><b>00/01:</b> Bari</li><li><span class="pastiglia" style="background:#FFD966"></span><b>01/02:</b> Bari 2002</li><li><span class="pastiglia" style="background:#FFD966"></span><b>02/03:</b> Bari</li><li><span class="pastiglia" style="background:#FFD966"></span><b>03/04:</b> Bari 2004</li><li><span class="pastiglia" style="background:#E69138"></span><b>04/05:</b> Bari 2005</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>05/06:</b> Bari 2006</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>07/08:</b> Bari 2008/2009</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>13/14:</b> Bari - Barletta Andria Trani 2014/2015</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Brindisi - Lecce</p>
-<ul class="ricercati"><li><span class="pastiglia" style="background:#92D050"></span><b>81/82:</b> Brindisi - Lecce 82</li><li><span class="pastiglia" style="background:#FF0000"></span><b>82/83:</b> Brindisi - Lecce 83</li><li><span class="pastiglia" style="background:#00B0F0"></span><b>83/84:</b> Brindisi - Lecce 84</li><li><span class="pastiglia" style="background:#92D050"></span><b>84/85:</b> Brindisi - Lecce 85</li><li><span class="pastiglia" style="background:#FF0000"></span><b>85/86:</b> Brindisi - Lecce 86</li></ul></div>
+<ul class="ricercati"><li><span class="pastiglia" style="background:#92D050"></span><b>81/82:</b> Brindisi - Lecce 82</li><li><span class="pastiglia" style="background:#FF0000"></span><b>82/83:</b> Brindisi - Lecce 83</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Brindisi</p>
 <ul class="ricercati"><li><span class="pastiglia" style="background:#C4BC96"></span><b>95/96:</b> Brindisi 96</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>96/97:</b> Brindisi 97</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Foggia</p>
