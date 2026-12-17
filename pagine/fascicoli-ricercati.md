@@ -1,6 +1,6 @@
 # Fascicoli ricercati
 
-Questa pagina elenca i **649 fascicoli** che il censimento dà per pubblicati ma che non sono
+Questa pagina elenca i **647 fascicoli** che il censimento dà per pubblicati ma che non sono
 ancora in raccolta, divisi per regione e per raggruppamento provinciale, e i 20 fascicoli la cui
 pubblicazione è probabile ma non confermata, segnati da un punto interrogativo. Per ciascuno sono indicati
 l'annata, il nome come compare in copertina e, nel quadratino, il colore della copertina, come nella
@@ -316,15 +316,15 @@ Mancano 27 dei 142 fascicoli accertati · [pagina della raccolta](sicilia.md) ·
 
 ## Toscana {#toscana}
 
-Mancano 61 dei 177 fascicoli accertati, più 1 probabile · [pagina della raccolta](toscana.md) · [tabella della raccolta](tabella-raccolta.md#toscana)
+Mancano 59 dei 177 fascicoli accertati, più 1 probabile · [pagina della raccolta](toscana.md) · [tabella della raccolta](tabella-raccolta.md#toscana)
 
 <div class="ricercati">
 <div class="provincia-ricercata"><p class="linea-ricercata">Arezzo - Siena</p>
 <ul class="ricercati"><li><span class="pastiglia" style="background:#92D050"></span><b>87/88:</b> Arezzo - Siena 87</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>96/97:</b> Arezzo - Siena 96</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>97/98:</b> Arezzo - Siena 97</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Firenze e dintorni</p>
-<ul class="ricercati"><li><span class="pastiglia" style="background:#E69138"></span><b>05/06:</b> Firenze e dintorni 2005</li><li><span class="pastiglia" style="background:#F6B26B"></span><b>09/10:</b> Firenze e dintorni 2009/2010</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>10/11:</b> Firenze e dintorni 2010/2011</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>13/14:</b> Firenze 2013/2014</li></ul></div>
+<ul class="ricercati"><li><span class="pastiglia" style="background:#F6B26B"></span><b>09/10:</b> Firenze e dintorni 2009/2010</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>10/11:</b> Firenze e dintorni 2010/2011</li><li><span class="pastiglia" style="background:#F9CB9C"></span><b>13/14:</b> Firenze 2013/2014</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Provincia di Firenze (Prato - Provincia di Firenze dal 1995)</p>
-<ul class="ricercati"><li><span class="pastiglia" style="background:#92D050"></span><b>84/85:</b> Provincia di Firenze 84</li><li><span class="pastiglia" style="background:#92D050"></span><b>87/88:</b> Provincia di Firenze 87</li><li class="forse" title="Pubblicazione probabile, non confermata"><span class="pastiglia"></span><b>99/00:</b> Prato - Provincia di Firenze 1999/2000 <i>?</i></li></ul></div>
+<ul class="ricercati"><li><span class="pastiglia" style="background:#92D050"></span><b>84/85:</b> Provincia di Firenze 84</li><li class="forse" title="Pubblicazione probabile, non confermata"><span class="pastiglia"></span><b>99/00:</b> Prato - Provincia di Firenze 1999/2000 <i>?</i></li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Grosseto</p>
 <ul class="ricercati"><li><span class="pastiglia" style="background:#92D050"></span><b>81/82:</b> Grosseto 81</li><li><span class="pastiglia" style="background:#FF0000"></span><b>82/83:</b> Grosseto 82</li><li><span class="pastiglia" style="background:#00B0F0"></span><b>83/84:</b> Grosseto 83</li><li><span class="pastiglia" style="background:#92D050"></span><b>87/88:</b> Grosseto 87</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>94/95:</b> Grosseto 94</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>96/97:</b> Grosseto 96</li><li><span class="pastiglia" style="background:#C4BC96"></span><b>97/98:</b> Grosseto 97</li></ul></div>
 <div class="provincia-ricercata"><p class="linea-ricercata">Livorno - Pisa</p>

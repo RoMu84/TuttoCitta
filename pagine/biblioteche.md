@@ -3,7 +3,7 @@
 Questa pagina raccoglie i dati del censimento in formati pronti per essere caricati nei sistemi di
 biblioteche e archivi. Il catalogo descrive tutti i **2.011 fascicoli** TuttoCittà accertati o
 probabili, dal 1981 al 2014, ciascuno con un [codice stabile](edizioni.md#i-codici-dei-fascicoli); per i
-1.342 fascicoli presenti nella raccolta riporta anche pagine, formato e il collegamento alla loro
+1.344 fascicoli presenti nella raccolta riporta anche pagine, formato e il collegamento alla loro
 scheda. La raccolta nel suo insieme è descritta nella [scheda archivistica](scheda-raccolta.md), secondo
 lo standard ISAD(G).
 
@@ -17,7 +17,7 @@ lo standard ISAD(G).
 <tr><td class="tit"><a href="../dati/fascicoli_lungo.csv">fascicoli_lungo.csv</a></td><td data-t="Formato">CSV, UTF-8</td><td class="riga">il censimento completo, una riga per serie e annata, compresi i fascicoli non pubblicati</td><td class="ann">425 kB</td></tr>
 </tbody></table></div>
 
-I file sono aggiornati al 15 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
+I file sono aggiornati al 17 dicembre 2026 e si rigenerano a ogni aggiornamento del censimento; i loro indirizzi
 non cambiano, e i codici dei fascicoli nemmeno.
 
 ## Il dizionario dei campi
