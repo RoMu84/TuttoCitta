@@ -8,63 +8,62 @@ elencati, è il pezzo mancante: ogni segnalazione aggiorna il censimento.
 ## L'annata 1998/1999, la più critica di tutto il ciclo
 
 Nell'annata 1997/1998 i fascicoli erano 87 e coprivano tutte le province italiane. Nell'annata
-1999/2000 erano **42**: lo dichiara la SEAT Pagine Gialle S.p.A. nel bilancio d'esercizio 1998 e lo
-ripete il [prospetto per l'ammissione alla quotazione delle azioni Seat (già Otto)](https://web.archive.org/web/20000823101428/http://www.seat.it/pdf/copiaquo_integrale.pdf)
+1999/2000 l'editore ne dichiara **42**: il numero è nel bilancio d'esercizio 1998 della SEAT Pagine Gialle
+S.p.A. e nel [prospetto per l'ammissione alla quotazione delle azioni Seat (già Otto)](https://web.archive.org/web/20000823101428/http://www.seat.it/pdf/copiaquo_integrale.pdf)
 del 1999, a pagina 34: «Dal 1999 TuttoCittà è disponibile all'interno di tutte le edizioni di PAGINE
 GIALLE Lavoro (escluse le edizioni di Roma e Milano per le quali ci sarà la distribuzione del fascicolo
 separato) ed in 60 edizioni di PAGINE GIALLE Casa. Per 42 edizioni il TuttoCittà viene mantenuto come
 fascicolo a sé stante e distribuito unitamente alle PAGINE GIALLE Casa».
 
 Per l'annata intermedia nessun documento dà il numero dei fascicoli, ma lo stesso prospetto, a pagina 31,
-dà quello dei volumi delle Pagine Gialle che ne presero il posto: «dal 1998» la cartografia delle località
-è inserita «in 45 edizioni di PAGINE GIALLE per le famiglie». Le Pagine Gialle Casa del 1998/1999 sono
-115 volumi, che si raggruppano nelle stesse aree dei fascicoli del 1997/1998: tre volumi per la
+dà quello delle edizioni delle Pagine Gialle che ne presero il posto: «dal 1998» la cartografia delle
+località è inserita «in 45 edizioni di PAGINE GIALLE per le famiglie». Le Pagine Gialle Casa del 1998/1999
+sono 115 volumi, che si raggruppano nelle stesse aree dei fascicoli del 1997/1998: tre volumi per la
 provincia di Bologna, cinque per la provincia di Milano, uno per Cagliari e uno per Oristano, che fino al
 1997/1998 avevano un fascicolo in comune ([l'elenco, volume per volume](../dati/pagine_gialle_casa.csv)).
-Sommando i volumi delle aree che il censimento dà per non pubblicate nel 1998/1999 si ottengono
-**46**. A questi si aggiunge Oristano, che dal 1998/1999 non è più compreso nel fascicolo di
-Cagliari e ha la sua cartografia nelle Pagine Gialle: in tutto 47 volumi con le mappe, due più dei 45
-dichiarati. Il conto è cambiato quando è emerso che **Cosenza 1998/1999 non è mai uscito**: le Pagine Gialle
-Casa di Cosenza del 1999, «da utilizzare fino a marzo 2000», contengono la cartografia, e il fascicolo, che
-il censimento dava per probabile, è passato fra i non pubblicati.
+Oristano dal 1998/1999 ha la sua cartografia nelle Pagine Gialle.
 
-Prendendo per buono il numero dell'editore, il conto torna se nelle aree date per non pubblicate uscirono
-fascicoli che il censimento non conosce ancora, nemmeno fra i probabili, per due volumi in tutto: un
-fascicolo di due province, come Arezzo - Siena o Chieti - Pescara, oppure due fascicoli di una provincia
-sola. È il pezzo mancante da cercare.
+Per confrontare i 45 col censimento bisogna sapere come contava l'editore, e lo mostra il **2002**, un'annata
+senza incognite. Nella [relazione annuale per il 2002](https://www.sec.gov/Archives/edgar/data/1120093/000115697303000997/f00589e20vf.htm) depositata negli Stati Uniti la
+società dichiara 35 fascicoli separati, esattamente i 35 accertati, e 65 edizioni Casa con TuttoCittà
+all'interno. I volumi delle aree senza fascicolo sono però 75, contati sull'elenco del 1999/2000. I 65
+tornano se ogni provincia divisa in tre volumi — Roma, Bologna, Firenze, Napoli e Torino — vale per
+un'edizione sola. **È una deduzione, nessun documento lo dice**, ma lo stesso criterio fa tornare anche le
+altre due annate:
 
-Il confronto dice dunque tre cose. La prima: il confine fra fascicoli pubblicati e non pubblicati tracciato
-dal censimento coincide con quello dell'editore, salvo i due volumi ancora da spiegare. La seconda: i dieci fascicoli che il
-censimento ritiene probabili erano con ogni verosimiglianza tutti pubblicati, perché se ne mancasse uno i
-volumi da compensare sarebbero tre; Reggio Calabria, nella stessa situazione in cui era Cosenza, è il primo
-da verificare. La terza: i fascicoli dell'annata sono **circa 55**, cioè i 44 accertati, i probabili e
-quello ancora da identificare, con un margine di uno in più o in meno: fra 54 e 56. L'incertezza, che
-andava da 44 a 70 fascicoli, si riduce a pochi casi.
+<div class="scorri"><table class="schede-tel">
+<thead><tr><th>Annata</th><th>Edizioni con le mappe dichiarate</th><th>Dal censimento, se i probabili uscirono tutti</th><th>Dal censimento, se non ne uscì nessuno</th></tr></thead><tbody>
+<tr><td class="tit">1998/1999</td><td data-t="Dichiarate">45</td><td data-t="Tutti usciti"><b>45</b></td><td data-t="Nessuno uscito">55</td></tr>
+<tr><td class="tit">1999/2000</td><td data-t="Dichiarate">60</td><td data-t="Tutti usciti">50</td><td data-t="Nessuno uscito"><b>60</b></td></tr>
+<tr><td class="tit">2002/2003</td><td data-t="Dichiarate">65</td><td data-t="Tutti usciti">nessun probabile: <b>65</b></td><td data-t="Nessuno uscito">—</td></tr>
+</tbody></table></div>
 
-Il margine dipende da come si compensano i volumi. Con un fascicolo di due province i fascicoli sono
-55; con due fascicoli di una provincia sola, 56. Se invece uno dei probabili non uscì, come Cosenza, i
-volumi da compensare diventano tre, e un solo fascicolo di tre volumi, come la Provincia di Roma, porterebbe
-il totale a 54.
+Nel 1998/1999 il conto torna dunque se i dieci fascicoli probabili uscirono tutti, senza altri fascicoli da
+identificare: **circa 54**, cioè i 44 accertati e i probabili. Fino alla versione 1.8 questa pagina contava
+i volumi uno per uno, e ne deduceva un fascicolo ancora sconosciuto che ora non serve più.
 
-Un dato da tenere presente, che per ora non cambia il conto: le **Pagine Gialle Lavoro della Provincia di
-Napoli del 1998/1999** contengono le tavole del TuttoCittà. Non dicono se le Pagine Gialle Casa della
-provincia fossero accompagnate dal fascicolo, che il censimento continua a dare per probabile.
+Restano due riserve. Il conto non esclude che un probabile non sia uscito e che al suo posto ne sia uscito
+uno che non conosciamo. E c'è un indizio contrario per **Sondrio 1998/1999**: le sue Pagine Gialle Lavoro
+hanno TuttoCittà all'interno, mentre quelle degli stessi mesi di Lucca - Massa Carrara e di Como - Lecco,
+dove il fascicolo uscì, non lo hanno. Anche le Pagine Gialle Lavoro della **Provincia di Napoli** del
+1998/1999 contengono le tavole, ma sono successive di qualche mese e da sole non decidono: dal 1999 le mappe
+passarono in quasi tutte le edizioni Lavoro, comprese quelle di città che avevano il fascicolo, come Torino.
+Che un probabile possa non essere uscito lo mostra **Cosenza 1998/1999**: le Pagine Gialle Casa, «da utilizzare
+fino a marzo 2000», contengono la cartografia, e il fascicolo è passato fra i non pubblicati.
 
-## I fascicoli non identificati dell'annata 1999/2000
+## I 42 fascicoli dichiarati per il 1999/2000
 
-Nel 1999/2000 la matrice identifica 40 fascicoli contro i 42 dichiarati: restano da identificare due
-fascicoli. L'ultimo a essere identificato è **Pesaro - Urbino 1999/2000**, che il censimento dava per non
-pubblicato e la cui esistenza è stata accertata nel novembre 2026. Lo stesso confronto con le Pagine Gialle
-Casa, ancora 115 volumi, indica dove cercare gli altri. Per arrivare insieme a 42 fascicoli e a 60 volumi
-con TuttoCittà all'interno, i fascicoli mancanti dovrebbero accompagnare nove o dieci volumi delle
-Pagine Gialle, ma nessuna area ne ha più di tre, e due fascicoli ne accompagnano al massimo sei: le due
-cifre dell'editore non tornano alla lettera, forse perché il prospetto fu scritto all'inizio dell'annata.
-La combinazione più vicina al numero dei fascicoli è che i mancanti siano due delle quattro edizioni
-provinciali — **Provincia di Bologna, Provincia di Firenze, Provincia di Napoli e Provincia di Torino**,
-ciascuna distribuita con tre volumi delle Pagine Gialle; quella più vicina al numero dei volumi, che lo
-siano tre o tutte e quattro, per un totale di 43 o 44. Ne segue che fra i fascicoli probabili
-dell'annata più d'uno non uscì: con ogni probabilità quelli delle province minori — Asti, Cuneo, Mantova,
-Sondrio, Rovigo e Trento — nel 1999/2000 non uscirono più.
+Nel 1999/2000 la matrice identifica 40 fascicoli contro i 42 dichiarati. L'ultimo a essere identificato è
+**Pesaro - Urbino 1999/2000**, che il censimento dava per non pubblicato e la cui esistenza è stata accertata
+nel novembre 2026. Ne mancherebbero due, ma il confronto con le Pagine Gialle Casa non li trova: le 60 edizioni
+con le mappe tornano solo se nessuno dei dieci probabili uscì, e in quel caso i 40 accertati sono tutti.
+
+Le due cifre dell'editore, del resto, non stanno insieme. Nel 2002 i 35 fascicoli e le 65 edizioni con le
+mappe fanno 100; nel 1999/2000 anche i 40 accertati e le 60 edizioni fanno 100, mentre con 42 fascicoli si
+arriva a 102. O i due fascicoli in più esistono e le edizioni con le mappe furono meno di 60, oppure sono contati
+due volte. Un'ipotesi, per ora senza prove, è che siano Roma e Milano, per le quali il prospetto prevede il
+fascicolo separato anche con le Pagine Gialle Lavoro. Cade invece la supposizione, riportata qui fino alla
+versione 1.8, che i mancanti fossero edizioni provinciali di Bologna, Firenze, Napoli o Torino.
 
 Per l'annata 2000/2001 non c'è un numero dichiarato dall'editore: i 35 fascicoli sono quelli accertati.
 Nel 2000/2001 non compare nessuno dei fascicoli che nel 1999/2000 erano accertati per l'ultima volta
@@ -72,26 +71,58 @@ Nel 2000/2001 non compare nessuno dei fascicoli che nel 1999/2000 erano accertat
 delle Pagine Gialle immutata rispetto al 1999 (115 edizioni Casa e 87 Lavoro). Tre di quelle linee
 torneranno, ma solo dall'annata 2010/2011: Asti, Cuneo e Mantova.
 
+## Le Pagine Gialle Casa che risolverebbero la questione
+
+Per ciascun fascicolo probabile basta vedere la **copertina delle Pagine Gialle Casa** della stessa area e
+della stessa annata, quelle con la scritta «Per la vita pratica e la casa». Se in copertina c'è un riquadro
+lilla con la scritta **TuttoCittà** e le parole «con le cartine stradali e l'elenco completo delle vie», le
+mappe sono dentro il volume e il fascicolo non uscì; se il riquadro manca, il fascicolo era a parte. Il
+criterio è stato controllato su copertine di aree già note: il riquadro c'è a Macerata e Teramo nel 1998/1999
+e a Ravenna, Savona e Imperia nel 1999/2000, dove il fascicolo non uscì; manca a Roma nel 1998/1999 e ad
+Alessandria in entrambe le annate, dove uscì.
+
+L'edizione Lavoro, «Per l'impresa e chi lavora», non basta. I volumi da vedere sono 14 del 1998/1999 e
+18 del 1999/2000; dove la provincia è divisa in tre volumi dovrebbe bastarne uno, e le copertine
+necessarie scendono a 20.
+
+<div class="scorri"><table class="schede-tel">
+<thead><tr><th>Pagine Gialle Casa</th><th>Volumi</th><th>1998/1999</th><th>1999/2000</th></tr></thead><tbody>
+<tr><td class="tit">Asti</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Cuneo</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Imperia</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">—</td></tr>
+<tr><td class="tit">Mantova</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Provincia di Bologna</td><td data-t="Volumi">est, nord, sud</td><td data-t="1998/1999">—</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Provincia di Firenze</td><td data-t="Volumi">Prato, est, sud</td><td data-t="1998/1999">—</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Provincia di Napoli</td><td data-t="Volumi">nord, ovest, est</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Provincia di Torino</td><td data-t="Volumi">ovest, nord, sud</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Reggio Calabria</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">—</td></tr>
+<tr><td class="tit">Rovigo</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Sondrio</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+<tr><td class="tit">Trento</td><td data-t="Volumi">volume unico</td><td data-t="1998/1999">da vedere</td><td data-t="1999/2000">da vedere</td></tr>
+</tbody></table></div>
+
+Chi ha in casa uno di questi volumi può risolvere un caso con una fotografia della copertina: ecco
+[come contribuire](come-contribuire.md).
+
 ## Una stima del numero complessivo dei fascicoli
 
 I fascicoli accertati sono 1.991. Mettendo insieme quello che si è detto sopra si può stimare quanti
 fascicoli furono pubblicati in tutto: per le annate dal 1981/82 al 1997/98 e dal 2001/02 al 2014/15 si
 contano gli accertati, perché in quelle annate non ci sono fascicoli probabili; per il 1998/99 i 44
-accertati, i dieci probabili e uno ancora da identificare, con un margine di uno in più o in meno; per il 1999/2000 i 42
-dichiarati dall'editore o uno in più; per il 2000/01 i 35 accertati.
+accertati e i dieci probabili; per il 1999/2000 dai 40 accertati ai 42 dichiarati dall'editore; per il 2000/01 i 35 accertati.
 
 | Annate | Fascicoli |
 |---|---|
 | dal 1981/82 al 1997/98 | 1.366 |
-| 1998/99 | 54–56 |
-| 1999/2000 | 42–43 |
+| 1998/99 | circa 54 |
+| 1999/2000 | 40–42 |
 | 2000/01 | 35 |
 | dal 2001/02 al 2014/15 | 506 |
-| **Totale** | **2.003–2.006** |
+| **Totale** | **2.001–2.003** |
 
-Il totale stimato è dunque compreso **fra 2.003 e 2.006 fascicoli**: da 12 a 15 in più
-di quelli accertati, cioè i probabili del 1998/99 e i fascicoli del 1998/99 e del 1999/2000 che si sa
-esistiti ma non sono ancora stati identificati. Due avvertenze. Il 2000/01 e il 2001/02 sono contati con i loro
+Il totale stimato è dunque compreso **fra 2.001 e 2.003 fascicoli**: da 10 a 12 in più
+di quelli accertati, cioè i probabili del 1998/99 e, se esistono, i due fascicoli del 1999/2000 che
+l'editore dichiara e il censimento non trova. Due avvertenze. Il 2000/01 e il 2001/02 sono contati con i loro
 accertati, ma per nessuno dei due c'è un numero dichiarato dall'editore. E il 2009/10 comprende
 l'edizione speciale per la Sindone: il totale delle sole edizioni ordinarie è inferiore di uno.
 

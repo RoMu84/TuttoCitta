@@ -7,8 +7,8 @@ Gialle pubblicato da SEAT Pagine Gialle S.p.A. dal 1981 al 2014, poi confluito n
 **1.991 fascicoli accertati** — 1.990 edizioni ordinarie più 1 straordinaria — su 34 annate,
 20 regioni e 115 raggruppamenti provinciali.
 
-La stima complessiva, che include le edizioni del 1998/99 e del 1999/2000 non ancora identificate,
-supera di poco i 2.000 fascicoli: **fra 2.003 e 2.006** (il calcolo è in `pagine/questioni-aperte.md`).
+La stima complessiva, che include le edizioni probabili del 1998/99 e quelle del 1999/2000 dichiarate
+dall'editore ma non identificate, supera di poco i 2.000 fascicoli: **fra 2.001 e 2.003** (il calcolo è in `pagine/questioni-aperte.md`).
 
 Registrazione della testata: Tribunale di Torino n. 3026 del 1981. Stampatore: ILTE, Moncalieri.
 
@@ -117,31 +117,28 @@ Tre limiti vanno dichiarati.
 ricostruzione basata sulle regolarità editoriali. È una posizione falsificabile: il ritrovamento di un
 esemplare comporta l'aggiornamento del dato, non una difesa della ricostruzione.
 
-**L'annata 1998/1999 non ha un numero dichiarato, ma si può stimare: circa 55 fascicoli.** Fra gli 87
+**L'annata 1998/1999 non ha un numero dichiarato, ma si può stimare: circa 54 fascicoli.** Fra gli 87
 del 1997/98 e i 42 del 1999/2000 — questi ultimi dichiarati dalla SEAT Pagine Gialle nel bilancio
 d'esercizio 1998 e nel prospetto di quotazione delle azioni Seat del 1999 (p. 34) — l'editore non
 dichiara il numero dei fascicoli, ma lo stesso prospetto (p. 31) dichiara che «dal 1998» la cartografia
-è inserita in 45 edizioni delle Pagine Gialle Casa. I volumi delle Pagine Gialle Casa delle aree che il
-censimento dà per non pubblicate nel 1998/1999 sono 46, 47 con Oristano, la cui cartografia passa nelle
-Pagine Gialle proprio quell'anno (`dati/pagine_gialle_casa.csv`); Cosenza 1998/1999, prima fra i
-probabili, è fra questi: le Pagine Gialle Casa di Cosenza del 1999 contengono la cartografia. Prendendo
-per buono il numero dell'editore, il conto torna se nelle aree date per non pubblicate uscirono fascicoli
-che il censimento non conosce ancora, per due volumi in tutto; i 10 fascicoli probabili di quell'annata
-erano con ogni verosimiglianza tutti pubblicati. La stima è quindi 44 accertati, 10 probabili e uno da
-identificare: circa 55, fra 54 e 56 secondo come si compensano i volumi. Le Pagine Gialle Lavoro della
-Provincia di Napoli del 1998/1999 contengono le tavole del TuttoCittà: il dato per ora non cambia il conto,
-perché non dice se le Pagine Gialle Casa avessero il fascicolo. Vedi `pagine/questioni-aperte.md`.
+è inserita in 45 edizioni delle Pagine Gialle Casa. Il modo di contare dell'editore si ricava dal 2002,
+annata senza incognite: la relazione annuale di Seat Pagine Gialle (Form 20-F, SEC, 2003) dichiara 35
+fascicoli separati, quanti ne sono accertati, e 65 edizioni Casa con le mappe, che tornano se ogni
+provincia divisa in tre volumi vale per un'edizione sola. È una deduzione. Con lo stesso criterio le 45
+edizioni del 1998/1999 tornano se i 10 fascicoli probabili uscirono tutti: 44 accertati e 10 probabili.
+C'è un indizio contrario per Sondrio. Vedi `pagine/questioni-aperte.md`.
 
-**Resta un solo scostamento su trentaquattro annate, e non è un errore.** Nel 1999/2000 la matrice
-identifica 40 fascicoli contro i 42 dichiarati dall'editore: i due di differenza sono edizioni la cui
-esistenza è certa e la cui identità non è nota. Lo scostamento misura dunque ciò che ancora manca, e va
-letto come un'informazione: era di tre fascicoli finché, nel novembre 2026, non è stata accertata
+**Resta un solo scostamento su trentaquattro annate.** Nel 1999/2000 la matrice identifica 40 fascicoli
+contro i 42 dichiarati dall'editore. Era di tre fascicoli finché, nel novembre 2026, non è stata accertata
 l'esistenza di Pesaro - Urbino 1999/2000, che il censimento dava per non pubblicato. Lo stesso confronto
-con le Pagine Gialle Casa indica dove cercare: con ogni probabilità sono due delle quattro edizioni
-provinciali di Bologna, Firenze, Napoli e Torino.
+con le Pagine Gialle Casa (60 edizioni con le mappe dichiarate) torna però solo se nessuno dei 10
+probabili dell'annata uscì, e quindi se i 40 accertati sono tutti: i due in più possono essere edizioni
+ancora da identificare oppure un doppio conteggio dell'editore.
 
 **L'incertezza residua è quasi tutta concentrata in due annate.** Delle 20 celle marcate come
-pubblicazione probabile non confermata, 10 stanno nell'annata 1998/1999 e 10 nella 1999/2000.
+pubblicazione probabile non confermata, 10 stanno nell'annata 1998/1999 e 10 nella 1999/2000. A decidere
+ciascun caso basta la copertina delle Pagine Gialle Casa della stessa area e annata: l'elenco dei volumi
+da cercare è in `pagine/questioni-aperte.md`.
 
 Il rapporto certifica inoltre che **nessuna correzione è applicata fuori dai dati**: l'intero pacchetto
 si rigenera dai soli fogli di origine, senza interventi a mano sui file prodotti.
